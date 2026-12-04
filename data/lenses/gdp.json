@@ -1,0 +1,117 @@
+{
+  "id": "gdp",
+  "geometry": "choropleth",
+  "unit": "USD/person",
+  "coverage": "states",
+  "notes": "Illustrative GSDP per capita (USD).",
+  "states": {
+    "AP": {
+      "value": 2820
+    },
+    "AR": {
+      "value": 3170
+    },
+    "AS": {
+      "value": 1735
+    },
+    "BR": {
+      "value": 750
+    },
+    "CT": {
+      "value": 1920
+    },
+    "GA": {
+      "value": 7560
+    },
+    "GJ": {
+      "value": 3915
+    },
+    "HR": {
+      "value": 4480
+    },
+    "HP": {
+      "value": 3345
+    },
+    "JH": {
+      "value": 1370
+    },
+    "KA": {
+      "value": 4565
+    },
+    "KL": {
+      "value": 3925
+    },
+    "MP": {
+      "value": 1900
+    },
+    "MH": {
+      "value": 4115
+    },
+    "MN": {
+      "value": 1705
+    },
+    "ML": {
+      "value": 1730
+    },
+    "MZ": {
+      "value": 3235
+    },
+    "NL": {
+      "value": 1875
+    },
+    "OR": {
+      "value": 2265
+    },
+    "PB": {
+      "value": 3065
+    },
+    "RJ": {
+      "value": 2270
+    },
+    "SK": {
+      "value": 7255
+    },
+    "TN": {
+      "value": 4335
+    },
+    "TG": {
+      "value": 4720
+    },
+    "TR": {
+      "value": 2285
+    },
+    "UP": {
+      "value": 1205
+    },
+    "UT": {
+      "value": 3560
+    },
+    "WB": {
+      "value": 2080
+    },
+    "AN": {
+      "value": 3475
+    },
+    "CH": {
+      "value": 6280
+    },
+    "DN": {
+      "value": 3570
+    },
+    "DL": {
+      "value": 6460
+    },
+    "JK": {
+      "value": 2060
+    },
+    "LA": {
+      "value": 3000
+    },
+    "LD": {
+      "value": 2205
+    },
+    "PY": {
+      "value": 3950
+    }
+  }
+}

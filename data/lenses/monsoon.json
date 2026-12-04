@@ -1,0 +1,117 @@
+{
+  "id": "monsoon",
+  "geometry": "choropleth",
+  "unit": "mm",
+  "coverage": "states",
+  "notes": "Illustrative southwest-monsoon seasonal rainfall.",
+  "states": {
+    "AP": {
+      "value": 850
+    },
+    "AR": {
+      "value": 1600
+    },
+    "AS": {
+      "value": 1800
+    },
+    "BR": {
+      "value": 1000
+    },
+    "CT": {
+      "value": 1100
+    },
+    "GA": {
+      "value": 2500
+    },
+    "GJ": {
+      "value": 600
+    },
+    "HR": {
+      "value": 450
+    },
+    "HP": {
+      "value": 900
+    },
+    "JH": {
+      "value": 1100
+    },
+    "KA": {
+      "value": 900
+    },
+    "KL": {
+      "value": 2200
+    },
+    "MP": {
+      "value": 900
+    },
+    "MH": {
+      "value": 1000
+    },
+    "MN": {
+      "value": 1400
+    },
+    "ML": {
+      "value": 2500
+    },
+    "MZ": {
+      "value": 1800
+    },
+    "NL": {
+      "value": 1500
+    },
+    "OR": {
+      "value": 1200
+    },
+    "PB": {
+      "value": 450
+    },
+    "RJ": {
+      "value": 400
+    },
+    "SK": {
+      "value": 2000
+    },
+    "TN": {
+      "value": 400
+    },
+    "TG": {
+      "value": 700
+    },
+    "TR": {
+      "value": 1600
+    },
+    "UP": {
+      "value": 800
+    },
+    "UT": {
+      "value": 1200
+    },
+    "WB": {
+      "value": 1400
+    },
+    "AN": {
+      "value": 2200
+    },
+    "CH": {
+      "value": 700
+    },
+    "DN": {
+      "value": 1800
+    },
+    "DL": {
+      "value": 550
+    },
+    "JK": {
+      "value": 500
+    },
+    "LA": {
+      "value": 50
+    },
+    "LD": {
+      "value": 1200
+    },
+    "PY": {
+      "value": 800
+    }
+  }
+}

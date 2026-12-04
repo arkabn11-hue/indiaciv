@@ -1,0 +1,426 @@
+{
+  "types": [
+    {
+      "id": "coal",
+      "name": "Coal",
+      "category": "mineral",
+      "emoji": "⛏️",
+      "icon": "r-coal",
+      "color": "#4a4038",
+      "unit": "Mt/yr",
+      "description": "Major coalfields and mines."
+    },
+    {
+      "id": "iron",
+      "name": "Iron ore",
+      "category": "mineral",
+      "emoji": "🔩",
+      "icon": "r-iron",
+      "color": "#8b4513",
+      "unit": "Mt/yr",
+      "description": "Iron-ore belts of Odisha, Jharkhand, Karnataka and Chhattisgarh."
+    },
+    {
+      "id": "oil",
+      "name": "Oil & gas",
+      "category": "energy",
+      "emoji": "🛢️",
+      "icon": "r-oil",
+      "color": "#2c3e50",
+      "unit": "kbd",
+      "description": "Onshore and offshore hydrocarbon fields."
+    },
+    {
+      "id": "solar",
+      "name": "Solar park",
+      "category": "energy",
+      "emoji": "☀️",
+      "icon": "r-solar",
+      "color": "#f1c40f",
+      "unit": "MW",
+      "description": "Utility-scale solar parks."
+    },
+    {
+      "id": "tea",
+      "name": "Tea",
+      "category": "agriculture",
+      "emoji": "🍃",
+      "icon": "r-tea",
+      "color": "#27ae60",
+      "unit": "kt/yr",
+      "description": "Tea estates of Assam, Darjeeling and Nilgiris."
+    },
+    {
+      "id": "spices",
+      "name": "Spices",
+      "category": "agriculture",
+      "emoji": "🌶️",
+      "icon": "r-spices",
+      "color": "#c0392b",
+      "unit": "kt/yr",
+      "description": "Pepper, cardamom, chilli and spice belts."
+    },
+    {
+      "id": "port",
+      "name": "Major port",
+      "category": "trade",
+      "emoji": "⚓",
+      "icon": "r-port",
+      "color": "#2980b9",
+      "unit": "Mt/yr",
+      "description": "Major cargo ports."
+    },
+    {
+      "id": "it_hub",
+      "name": "IT & Tech Hub",
+      "category": "tech",
+      "emoji": "💻",
+      "icon": "y-science",
+      "color": "#4fa3e0",
+      "unit": "$B exports",
+      "description": "Major software, electronics & R&D technology corridors."
+    },
+    {
+      "id": "textiles",
+      "name": "Textile Cluster",
+      "category": "industry",
+      "emoji": "🧵",
+      "icon": "y-production",
+      "color": "#d9823b",
+      "unit": "index",
+      "description": "Cotton, silk, apparel & technical textile hubs."
+    }
+  ],
+  "items": [
+    {
+      "id": "coal-jharia",
+      "type": "coal",
+      "name": "Jharia Coalfield",
+      "stateCode": "IN-JH",
+      "lat": 23.74,
+      "lon": 86.41,
+      "value": 30,
+      "blurb": "India's classic coking-coal field near Dhanbad."
+    },
+    {
+      "id": "coal-korba",
+      "type": "coal",
+      "name": "Korba Coalfield",
+      "stateCode": "IN-CT",
+      "lat": 22.35,
+      "lon": 82.7,
+      "value": 40,
+      "blurb": "Large thermal-coal complex feeding Korba power plants."
+    },
+    {
+      "id": "coal-singareni",
+      "type": "coal",
+      "name": "Singareni Collieries",
+      "stateCode": "IN-TG",
+      "lat": 17.97,
+      "lon": 80.78,
+      "value": 65,
+      "blurb": "SCCL mines of the Godavari valley."
+    },
+    {
+      "id": "coal-talcher",
+      "type": "coal",
+      "name": "Talcher Coalfield",
+      "stateCode": "IN-OR",
+      "lat": 20.95,
+      "lon": 85.23,
+      "value": 50,
+      "blurb": "Major Odisha coalfield for power and industry."
+    },
+    {
+      "id": "iron-bailadila",
+      "type": "iron",
+      "name": "Bailadila Mines",
+      "stateCode": "IN-CT",
+      "lat": 18.72,
+      "lon": 81.23,
+      "value": 20,
+      "blurb": "High-grade iron ore of Bastar / Dantewada."
+    },
+    {
+      "id": "iron-barbili",
+      "type": "iron",
+      "name": "Barbil–Koira Belt",
+      "stateCode": "IN-OR",
+      "lat": 22.12,
+      "lon": 85.38,
+      "value": 45,
+      "blurb": "Odisha's dense iron-ore mining belt."
+    },
+    {
+      "id": "iron-bellary",
+      "type": "iron",
+      "name": "Ballari Iron Ore",
+      "stateCode": "IN-KA",
+      "lat": 15.14,
+      "lon": 76.92,
+      "value": 25,
+      "blurb": "Karnataka iron-ore hills around Ballari–Hosapete."
+    },
+    {
+      "id": "oil-mumbai-high",
+      "type": "oil",
+      "name": "Mumbai High",
+      "stateCode": "IN-MH",
+      "lat": 19.5,
+      "lon": 71.3,
+      "value": 150,
+      "blurb": "Offshore Arabian Sea oil & gas complex."
+    },
+    {
+      "id": "oil-kg-basin",
+      "type": "oil",
+      "name": "Krishna–Godavari Basin",
+      "stateCode": "IN-AP",
+      "lat": 16.5,
+      "lon": 82.2,
+      "value": 80,
+      "blurb": "KG Basin offshore and onshore gas plays."
+    },
+    {
+      "id": "oil-assam",
+      "type": "oil",
+      "name": "Assam Oilfields",
+      "stateCode": "IN-AS",
+      "lat": 27.29,
+      "lon": 95.32,
+      "value": 40,
+      "blurb": "Historic Digboi–Dibrugarh hydrocarbon belt."
+    },
+    {
+      "id": "oil-cambay",
+      "type": "oil",
+      "name": "Cambay Basin",
+      "stateCode": "IN-GJ",
+      "lat": 22.3,
+      "lon": 72.7,
+      "value": 50,
+      "blurb": "Gujarat onshore oil & gas fields."
+    },
+    {
+      "id": "solar-bhadla",
+      "type": "solar",
+      "name": "Bhadla Solar Park",
+      "stateCode": "IN-RJ",
+      "lat": 27.54,
+      "lon": 71.92,
+      "value": 2245,
+      "blurb": "One of the world's largest solar parks in Rajasthan."
+    },
+    {
+      "id": "solar-pavagada",
+      "type": "solar",
+      "name": "Pavagada Solar Park",
+      "stateCode": "IN-KA",
+      "lat": 14.1,
+      "lon": 77.28,
+      "value": 2050,
+      "blurb": "Ultra-mega solar park in Tumakuru district."
+    },
+    {
+      "id": "solar-kurnool",
+      "type": "solar",
+      "name": "Kurnool Ultra Mega Solar",
+      "stateCode": "IN-AP",
+      "lat": 15.8,
+      "lon": 78.05,
+      "value": 1000,
+      "blurb": "Andhra Pradesh ultra-mega solar park."
+    },
+    {
+      "id": "solar-rewa",
+      "type": "solar",
+      "name": "Rewa Solar Park",
+      "stateCode": "IN-MP",
+      "lat": 24.53,
+      "lon": 81.3,
+      "value": 750,
+      "blurb": "Madhya Pradesh solar park supplying Delhi Metro etc."
+    },
+    {
+      "id": "tea-assam",
+      "type": "tea",
+      "name": "Assam Tea Belt",
+      "stateCode": "IN-AS",
+      "lat": 26.75,
+      "lon": 94.22,
+      "value": 650,
+      "blurb": "Brahmaputra valley CTC and orthodox tea estates."
+    },
+    {
+      "id": "tea-darjeeling",
+      "type": "tea",
+      "name": "Darjeeling Tea",
+      "stateCode": "IN-WB",
+      "lat": 27.04,
+      "lon": 88.26,
+      "value": 8,
+      "blurb": "GI-tagged highland tea of the Darjeeling hills."
+    },
+    {
+      "id": "tea-nilgiris",
+      "type": "tea",
+      "name": "Nilgiri Tea",
+      "stateCode": "IN-TN",
+      "lat": 11.41,
+      "lon": 76.7,
+      "value": 60,
+      "blurb": "South Indian highland tea around Ooty–Coonoor."
+    },
+    {
+      "id": "spices-kerala",
+      "type": "spices",
+      "name": "Kerala Spice Belt",
+      "stateCode": "IN-KL",
+      "lat": 9.59,
+      "lon": 76.97,
+      "value": 80,
+      "blurb": "Pepper, cardamom and other spices of the Western Ghats."
+    },
+    {
+      "id": "spices-guntur",
+      "type": "spices",
+      "name": "Guntur Chilli",
+      "stateCode": "IN-AP",
+      "lat": 16.3,
+      "lon": 80.44,
+      "value": 200,
+      "blurb": "India's largest chilli trading hub."
+    },
+    {
+      "id": "spices-kandla-export",
+      "type": "spices",
+      "name": "Unjha Spice Market",
+      "stateCode": "IN-GJ",
+      "lat": 23.8,
+      "lon": 72.39,
+      "value": 100,
+      "blurb": "Major cumin and spice mandi of north Gujarat."
+    },
+    {
+      "id": "port-mundra",
+      "type": "port",
+      "name": "Mundra Port",
+      "stateCode": "IN-GJ",
+      "lat": 22.84,
+      "lon": 69.72,
+      "value": 150,
+      "blurb": "India's largest commercial port by cargo."
+    },
+    {
+      "id": "port-jnpt",
+      "type": "port",
+      "name": "Jawaharlal Nehru Port",
+      "stateCode": "IN-MH",
+      "lat": 18.95,
+      "lon": 72.95,
+      "value": 80,
+      "blurb": "Nhava Sheva — India's busiest container port."
+    },
+    {
+      "id": "port-chennai",
+      "type": "port",
+      "name": "Chennai Port",
+      "stateCode": "IN-TN",
+      "lat": 13.1,
+      "lon": 80.3,
+      "value": 50,
+      "blurb": "Major east-coast general and container port."
+    },
+    {
+      "id": "port-paradip",
+      "type": "port",
+      "name": "Paradip Port",
+      "stateCode": "IN-OR",
+      "lat": 20.26,
+      "lon": 86.67,
+      "value": 140,
+      "blurb": "Bulk cargo gateway for Odisha minerals."
+    },
+    {
+      "id": "port-vizag",
+      "type": "port",
+      "name": "Visakhapatnam Port",
+      "stateCode": "IN-AP",
+      "lat": 17.69,
+      "lon": 83.29,
+      "value": 75,
+      "blurb": "Deep-water east-coast port and naval base neighbour."
+    },
+    {
+      "id": "it-bengaluru",
+      "type": "it_hub",
+      "name": "Bengaluru Tech Corridor",
+      "stateCode": "IN-KA",
+      "lat": 12.93,
+      "lon": 77.69,
+      "value": 95,
+      "blurb": "Electronic City, Whitefield & Outer Ring Road software ecosystem."
+    },
+    {
+      "id": "it-hyderabad",
+      "type": "it_hub",
+      "name": "HITEC City & Genome Valley",
+      "stateCode": "IN-TG",
+      "lat": 17.44,
+      "lon": 78.38,
+      "value": 45,
+      "blurb": "Telangana IT, cloud & biotech corridor."
+    },
+    {
+      "id": "it-pune",
+      "type": "it_hub",
+      "name": "Hinjewadi–Magarpatta IT Park",
+      "stateCode": "IN-MH",
+      "lat": 18.59,
+      "lon": 73.74,
+      "value": 30,
+      "blurb": "Western India software & automotive R&D hub."
+    },
+    {
+      "id": "it-ncr",
+      "type": "it_hub",
+      "name": "Noida–Gurugram Tech Belt",
+      "stateCode": "IN-UP",
+      "lat": 28.56,
+      "lon": 77.32,
+      "value": 40,
+      "blurb": "NCR software, fintech & electronics manufacturing corridor."
+    },
+    {
+      "id": "tex-surat",
+      "type": "textiles",
+      "name": "Surat Synthetic & Diamond Hub",
+      "stateCode": "IN-GJ",
+      "lat": 21.17,
+      "lon": 72.83,
+      "value": 90,
+      "blurb": "India's largest synthetic textile and diamond-polishing center."
+    },
+    {
+      "id": "tex-tiruppur",
+      "type": "textiles",
+      "name": "Tiruppur–Coimbatore Knitwear",
+      "stateCode": "IN-TN",
+      "lat": 11.11,
+      "lon": 77.34,
+      "value": 85,
+      "blurb": "Major cotton spinning & knitwear export cluster."
+    },
+    {
+      "id": "tex-ludhiana",
+      "type": "textiles",
+      "name": "Ludhiana Woollen & Apparel",
+      "stateCode": "IN-PB",
+      "lat": 30.9,
+      "lon": 75.85,
+      "value": 70,
+      "blurb": "North India's hosiery, apparel and light manufacturing hub."
+    }
+  ]
+}

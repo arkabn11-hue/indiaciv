@@ -1,0 +1,304 @@
+{
+  "id": "resources_map",
+  "geometry": "points",
+  "notes": "Subset of resources.json items for the resources lens.",
+  "points": [
+    {
+      "id": "coal-jharia",
+      "type": "coal",
+      "name": "Jharia Coalfield",
+      "stateCode": "IN-JH",
+      "lat": 23.74,
+      "lon": 86.41,
+      "value": 30
+    },
+    {
+      "id": "coal-korba",
+      "type": "coal",
+      "name": "Korba Coalfield",
+      "stateCode": "IN-CT",
+      "lat": 22.35,
+      "lon": 82.7,
+      "value": 40
+    },
+    {
+      "id": "coal-singareni",
+      "type": "coal",
+      "name": "Singareni Collieries",
+      "stateCode": "IN-TG",
+      "lat": 17.97,
+      "lon": 80.78,
+      "value": 65
+    },
+    {
+      "id": "coal-talcher",
+      "type": "coal",
+      "name": "Talcher Coalfield",
+      "stateCode": "IN-OR",
+      "lat": 20.95,
+      "lon": 85.23,
+      "value": 50
+    },
+    {
+      "id": "iron-bailadila",
+      "type": "iron",
+      "name": "Bailadila Mines",
+      "stateCode": "IN-CT",
+      "lat": 18.72,
+      "lon": 81.23,
+      "value": 20
+    },
+    {
+      "id": "iron-barbili",
+      "type": "iron",
+      "name": "Barbil–Koira Belt",
+      "stateCode": "IN-OR",
+      "lat": 22.12,
+      "lon": 85.38,
+      "value": 45
+    },
+    {
+      "id": "iron-bellary",
+      "type": "iron",
+      "name": "Ballari Iron Ore",
+      "stateCode": "IN-KA",
+      "lat": 15.14,
+      "lon": 76.92,
+      "value": 25
+    },
+    {
+      "id": "oil-mumbai-high",
+      "type": "oil",
+      "name": "Mumbai High",
+      "stateCode": "IN-MH",
+      "lat": 19.5,
+      "lon": 71.3,
+      "value": 150
+    },
+    {
+      "id": "oil-kg-basin",
+      "type": "oil",
+      "name": "Krishna–Godavari Basin",
+      "stateCode": "IN-AP",
+      "lat": 16.5,
+      "lon": 82.2,
+      "value": 80
+    },
+    {
+      "id": "oil-assam",
+      "type": "oil",
+      "name": "Assam Oilfields",
+      "stateCode": "IN-AS",
+      "lat": 27.29,
+      "lon": 95.32,
+      "value": 40
+    },
+    {
+      "id": "oil-cambay",
+      "type": "oil",
+      "name": "Cambay Basin",
+      "stateCode": "IN-GJ",
+      "lat": 22.3,
+      "lon": 72.7,
+      "value": 50
+    },
+    {
+      "id": "solar-bhadla",
+      "type": "solar",
+      "name": "Bhadla Solar Park",
+      "stateCode": "IN-RJ",
+      "lat": 27.54,
+      "lon": 71.92,
+      "value": 2245
+    },
+    {
+      "id": "solar-pavagada",
+      "type": "solar",
+      "name": "Pavagada Solar Park",
+      "stateCode": "IN-KA",
+      "lat": 14.1,
+      "lon": 77.28,
+      "value": 2050
+    },
+    {
+      "id": "solar-kurnool",
+      "type": "solar",
+      "name": "Kurnool Ultra Mega Solar",
+      "stateCode": "IN-AP",
+      "lat": 15.8,
+      "lon": 78.05,
+      "value": 1000
+    },
+    {
+      "id": "solar-rewa",
+      "type": "solar",
+      "name": "Rewa Solar Park",
+      "stateCode": "IN-MP",
+      "lat": 24.53,
+      "lon": 81.3,
+      "value": 750
+    },
+    {
+      "id": "tea-assam",
+      "type": "tea",
+      "name": "Assam Tea Belt",
+      "stateCode": "IN-AS",
+      "lat": 26.75,
+      "lon": 94.22,
+      "value": 650
+    },
+    {
+      "id": "tea-darjeeling",
+      "type": "tea",
+      "name": "Darjeeling Tea",
+      "stateCode": "IN-WB",
+      "lat": 27.04,
+      "lon": 88.26,
+      "value": 8
+    },
+    {
+      "id": "tea-nilgiris",
+      "type": "tea",
+      "name": "Nilgiri Tea",
+      "stateCode": "IN-TN",
+      "lat": 11.41,
+      "lon": 76.7,
+      "value": 60
+    },
+    {
+      "id": "spices-kerala",
+      "type": "spices",
+      "name": "Kerala Spice Belt",
+      "stateCode": "IN-KL",
+      "lat": 9.59,
+      "lon": 76.97,
+      "value": 80
+    },
+    {
+      "id": "spices-guntur",
+      "type": "spices",
+      "name": "Guntur Chilli",
+      "stateCode": "IN-AP",
+      "lat": 16.3,
+      "lon": 80.44,
+      "value": 200
+    },
+    {
+      "id": "spices-kandla-export",
+      "type": "spices",
+      "name": "Unjha Spice Market",
+      "stateCode": "IN-GJ",
+      "lat": 23.8,
+      "lon": 72.39,
+      "value": 100
+    },
+    {
+      "id": "port-mundra",
+      "type": "port",
+      "name": "Mundra Port",
+      "stateCode": "IN-GJ",
+      "lat": 22.84,
+      "lon": 69.72,
+      "value": 150
+    },
+    {
+      "id": "port-jnpt",
+      "type": "port",
+      "name": "Jawaharlal Nehru Port",
+      "stateCode": "IN-MH",
+      "lat": 18.95,
+      "lon": 72.95,
+      "value": 80
+    },
+    {
+      "id": "port-chennai",
+      "type": "port",
+      "name": "Chennai Port",
+      "stateCode": "IN-TN",
+      "lat": 13.1,
+      "lon": 80.3,
+      "value": 50
+    },
+    {
+      "id": "port-paradip",
+      "type": "port",
+      "name": "Paradip Port",
+      "stateCode": "IN-OR",
+      "lat": 20.26,
+      "lon": 86.67,
+      "value": 140
+    },
+    {
+      "id": "port-vizag",
+      "type": "port",
+      "name": "Visakhapatnam Port",
+      "stateCode": "IN-AP",
+      "lat": 17.69,
+      "lon": 83.29,
+      "value": 75
+    },
+    {
+      "id": "it-bengaluru",
+      "type": "it_hub",
+      "name": "Bengaluru Tech Corridor",
+      "stateCode": "IN-KA",
+      "lat": 12.93,
+      "lon": 77.69,
+      "value": 95
+    },
+    {
+      "id": "it-hyderabad",
+      "type": "it_hub",
+      "name": "HITEC City & Genome Valley",
+      "stateCode": "IN-TG",
+      "lat": 17.44,
+      "lon": 78.38,
+      "value": 45
+    },
+    {
+      "id": "it-pune",
+      "type": "it_hub",
+      "name": "Hinjewadi–Magarpatta IT Park",
+      "stateCode": "IN-MH",
+      "lat": 18.59,
+      "lon": 73.74,
+      "value": 30
+    },
+    {
+      "id": "it-ncr",
+      "type": "it_hub",
+      "name": "Noida–Gurugram Tech Belt",
+      "stateCode": "IN-UP",
+      "lat": 28.56,
+      "lon": 77.32,
+      "value": 40
+    },
+    {
+      "id": "tex-surat",
+      "type": "textiles",
+      "name": "Surat Synthetic & Diamond Hub",
+      "stateCode": "IN-GJ",
+      "lat": 21.17,
+      "lon": 72.83,
+      "value": 90
+    },
+    {
+      "id": "tex-tiruppur",
+      "type": "textiles",
+      "name": "Tiruppur–Coimbatore Knitwear",
+      "stateCode": "IN-TN",
+      "lat": 11.11,
+      "lon": 77.34,
+      "value": 85
+    },
+    {
+      "id": "tex-ludhiana",
+      "type": "textiles",
+      "name": "Ludhiana Woollen & Apparel",
+      "stateCode": "IN-PB",
+      "lat": 30.9,
+      "lon": 75.85,
+      "value": 70
+    }
+  ]
+}

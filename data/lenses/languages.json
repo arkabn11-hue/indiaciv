@@ -1,0 +1,231 @@
+{
+  "id": "languages",
+  "geometry": "choropleth",
+  "unit": "language",
+  "coverage": "states",
+  "notes": "Primary language from states.primary_languages[0].",
+  "categories": {
+    "Telugu": {
+      "label": "Telugu",
+      "count": 2
+    },
+    "English": {
+      "label": "English",
+      "count": 2
+    },
+    "Assamese": {
+      "label": "Assamese",
+      "count": 1
+    },
+    "Hindi": {
+      "label": "Hindi",
+      "count": 12
+    },
+    "Konkani": {
+      "label": "Konkani",
+      "count": 1
+    },
+    "Gujarati": {
+      "label": "Gujarati",
+      "count": 2
+    },
+    "Kannada": {
+      "label": "Kannada",
+      "count": 1
+    },
+    "Malayalam": {
+      "label": "Malayalam",
+      "count": 2
+    },
+    "Marathi": {
+      "label": "Marathi",
+      "count": 1
+    },
+    "Meitei": {
+      "label": "Meitei",
+      "count": 1
+    },
+    "Khasi": {
+      "label": "Khasi",
+      "count": 1
+    },
+    "Mizo": {
+      "label": "Mizo",
+      "count": 1
+    },
+    "Odia": {
+      "label": "Odia",
+      "count": 1
+    },
+    "Punjabi": {
+      "label": "Punjabi",
+      "count": 1
+    },
+    "Nepali": {
+      "label": "Nepali",
+      "count": 1
+    },
+    "Tamil": {
+      "label": "Tamil",
+      "count": 2
+    },
+    "Bengali": {
+      "label": "Bengali",
+      "count": 2
+    },
+    "Kashmiri": {
+      "label": "Kashmiri",
+      "count": 1
+    },
+    "Ladakhi": {
+      "label": "Ladakhi",
+      "count": 1
+    }
+  },
+  "states": {
+    "AP": {
+      "value": "Telugu",
+      "label": "Telugu"
+    },
+    "AR": {
+      "value": "English",
+      "label": "English"
+    },
+    "AS": {
+      "value": "Assamese",
+      "label": "Assamese"
+    },
+    "BR": {
+      "value": "Hindi",
+      "label": "Hindi"
+    },
+    "CT": {
+      "value": "Hindi",
+      "label": "Hindi"
+    },
+    "GA": {
+      "value": "Konkani",
+      "label": "Konkani"
+    },
+    "GJ": {
+      "value": "Gujarati",
+      "label": "Gujarati"
+    },
+    "HR": {
+      "value": "Hindi",
+      "label": "Hindi"
+    },
+    "HP": {
+      "value": "Hindi",
+      "label": "Hindi"
+    },
+    "JH": {
+      "value": "Hindi",
+      "label": "Hindi"
+    },
+    "KA": {
+      "value": "Kannada",
+      "label": "Kannada"
+    },
+    "KL": {
+      "value": "Malayalam",
+      "label": "Malayalam"
+    },
+    "MP": {
+      "value": "Hindi",
+      "label": "Hindi"
+    },
+    "MH": {
+      "value": "Marathi",
+      "label": "Marathi"
+    },
+    "MN": {
+      "value": "Meitei",
+      "label": "Meitei"
+    },
+    "ML": {
+      "value": "Khasi",
+      "label": "Khasi"
+    },
+    "MZ": {
+      "value": "Mizo",
+      "label": "Mizo"
+    },
+    "NL": {
+      "value": "English",
+      "label": "English"
+    },
+    "OR": {
+      "value": "Odia",
+      "label": "Odia"
+    },
+    "PB": {
+      "value": "Punjabi",
+      "label": "Punjabi"
+    },
+    "RJ": {
+      "value": "Hindi",
+      "label": "Hindi"
+    },
+    "SK": {
+      "value": "Nepali",
+      "label": "Nepali"
+    },
+    "TN": {
+      "value": "Tamil",
+      "label": "Tamil"
+    },
+    "TG": {
+      "value": "Telugu",
+      "label": "Telugu"
+    },
+    "TR": {
+      "value": "Bengali",
+      "label": "Bengali"
+    },
+    "UP": {
+      "value": "Hindi",
+      "label": "Hindi"
+    },
+    "UT": {
+      "value": "Hindi",
+      "label": "Hindi"
+    },
+    "WB": {
+      "value": "Bengali",
+      "label": "Bengali"
+    },
+    "AN": {
+      "value": "Hindi",
+      "label": "Hindi"
+    },
+    "CH": {
+      "value": "Hindi",
+      "label": "Hindi"
+    },
+    "DN": {
+      "value": "Gujarati",
+      "label": "Gujarati"
+    },
+    "DL": {
+      "value": "Hindi",
+      "label": "Hindi"
+    },
+    "JK": {
+      "value": "Kashmiri",
+      "label": "Kashmiri"
+    },
+    "LA": {
+      "value": "Ladakhi",
+      "label": "Ladakhi"
+    },
+    "LD": {
+      "value": "Malayalam",
+      "label": "Malayalam"
+    },
+    "PY": {
+      "value": "Tamil",
+      "label": "Tamil"
+    }
+  }
+}

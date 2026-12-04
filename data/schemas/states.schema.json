@@ -1,0 +1,180 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://indiaciv.local/schemas/states.schema.json",
+  "title": "IndiaCiv states",
+  "description": "Array of 28 states + 8 union territories.",
+  "type": "array",
+  "minItems": 36,
+  "maxItems": 36,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "code",
+      "abbr",
+      "name",
+      "type",
+      "zone",
+      "capital",
+      "capitalCoords",
+      "population",
+      "area_km2",
+      "gsdp_usd",
+      "gdp_per_capita_usd",
+      "literacy_rate",
+      "urbanization",
+      "power_gw",
+      "primary_languages",
+      "key_sectors",
+      "yields",
+      "source"
+    ],
+    "properties": {
+      "code": {
+        "type": "string",
+        "pattern": "^IN-[A-Z]{2}$"
+      },
+      "abbr": {
+        "type": "string",
+        "pattern": "^[A-Z]{2}$"
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "type": {
+        "type": "string",
+        "enum": [
+          "state",
+          "ut"
+        ]
+      },
+      "zone": {
+        "type": "string",
+        "enum": [
+          "north",
+          "south",
+          "east",
+          "west",
+          "central",
+          "northeast",
+          "islands"
+        ]
+      },
+      "capital": {
+        "type": "string"
+      },
+      "capitalCoords": {
+        "type": "object",
+        "required": [
+          "lat",
+          "lon"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "lat": {
+            "type": "number",
+            "minimum": -90,
+            "maximum": 90
+          },
+          "lon": {
+            "type": "number",
+            "minimum": -180,
+            "maximum": 180
+          }
+        }
+      },
+      "population": {
+        "type": "number",
+        "minimum": 0
+      },
+      "area_km2": {
+        "type": "number",
+        "minimum": 0
+      },
+      "gsdp_usd": {
+        "type": "number",
+        "minimum": 0
+      },
+      "gdp_per_capita_usd": {
+        "type": "number",
+        "minimum": 0
+      },
+      "literacy_rate": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "urbanization": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "power_gw": {
+        "type": "number",
+        "minimum": 0
+      },
+      "primary_languages": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 1
+      },
+      "key_sectors": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 1
+      },
+      "yields": {
+        "type": "object",
+        "required": [
+          "food",
+          "production",
+          "gold",
+          "science",
+          "culture"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "food": {
+            "type": "number"
+          },
+          "production": {
+            "type": "number"
+          },
+          "gold": {
+            "type": "number"
+          },
+          "science": {
+            "type": "number"
+          },
+          "culture": {
+            "type": "number"
+          }
+        }
+      },
+      "source": {
+        "type": "string"
+      },
+      "labelAnchor": {
+        "type": "object",
+        "properties": {
+          "lat": { "type": "number" },
+          "lon": { "type": "number" },
+          "angle": { "type": "number" }
+        }
+      },
+      "boundary": {
+        "type": "object",
+        "required": ["type", "coordinates"],
+        "properties": {
+          "type": { "type": "string", "enum": ["Polygon", "MultiPolygon"] },
+          "coordinates": { "type": "array" }
+        }
+      }
+    }
+  }
+}

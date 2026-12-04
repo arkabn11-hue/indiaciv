@@ -1,0 +1,97 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://indiaciv.local/schemas/lenses.schema.json",
+  "title": "IndiaCiv lenses registry",
+  "type": "object",
+  "required": [
+    "version",
+    "groups",
+    "lenses"
+  ],
+  "properties": {
+    "version": {
+      "type": "integer"
+    },
+    "vintage": {
+      "type": "string"
+    },
+    "groups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "lenses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "group",
+          "name",
+          "dataFile"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "group": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "icon": {
+            "type": "string"
+          },
+          "emoji": {
+            "type": "string"
+          },
+          "unit": {
+            "type": "string"
+          },
+          "format": {
+            "type": "string"
+          },
+          "scale": {
+            "type": "string"
+          },
+          "ramp": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "higher_is": {
+            "type": "string"
+          },
+          "geometry": {
+            "type": "string"
+          },
+          "dataFile": {
+            "type": "string",
+            "pattern": "^data/lenses/.+\\.json$"
+          },
+          "source": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "literacy",
+  "geometry": "choropleth",
+  "unit": "rate",
+  "coverage": "states",
+  "notes": "Literacy rate 0\u20131.",
+  "states": {
+    "AP": {
+      "value": 0.67
+    },
+    "AR": {
+      "value": 0.66
+    },
+    "AS": {
+      "value": 0.73
+    },
+    "BR": {
+      "value": 0.71
+    },
+    "CT": {
+      "value": 0.71
+    },
+    "GA": {
+      "value": 0.89
+    },
+    "GJ": {
+      "value": 0.79
+    },
+    "HR": {
+      "value": 0.77
+    },
+    "HP": {
+      "value": 0.84
+    },
+    "JH": {
+      "value": 0.68
+    },
+    "KA": {
+      "value": 0.76
+    },
+    "KL": {
+      "value": 0.96
+    },
+    "MP": {
+      "value": 0.71
+    },
+    "MH": {
+      "value": 0.83
+    },
+    "MN": {
+      "value": 0.77
+    },
+    "ML": {
+      "value": 0.75
+    },
+    "MZ": {
+      "value": 0.91
+    },
+    "NL": {
+      "value": 0.8
+    },
+    "OR": {
+      "value": 0.74
+    },
+    "PB": {
+      "value": 0.77
+    },
+    "RJ": {
+      "value": 0.67
+    },
+    "SK": {
+      "value": 0.82
+    },
+    "TN": {
+      "value": 0.8
+    },
+    "TG": {
+      "value": 0.73
+    },
+    "TR": {
+      "value": 0.87
+    },
+    "UP": {
+      "value": 0.7
+    },
+    "UT": {
+      "value": 0.8
+    },
+    "WB": {
+      "value": 0.77
+    },
+    "AN": {
+      "value": 0.87
+    },
+    "CH": {
+      "value": 0.86
+    },
+    "DN": {
+      "value": 0.78
+    },
+    "DL": {
+      "value": 0.86
+    },
+    "JK": {
+      "value": 0.69
+    },
+    "LA": {
+      "value": 0.68
+    },
+    "LD": {
+      "value": 0.92
+    },
+    "PY": {
+      "value": 0.87
+    }
+  }
+}

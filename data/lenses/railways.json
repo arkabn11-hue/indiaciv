@@ -1,0 +1,122 @@
+{
+  "id": "railways",
+  "geometry": "lines",
+  "notes": "Trunk rail polylines from infrastructure.json (lon,lat).",
+  "lines": [
+    {
+      "id": "rail-rajdhani-east",
+      "name": "Delhi\u2013Howrah trunk",
+      "tier": "main",
+      "pts": [
+        [
+          77.209,
+          28.6139
+        ],
+        [
+          80.3319,
+          26.4499
+        ],
+        [
+          85.1376,
+          25.5941
+        ],
+        [
+          88.3639,
+          22.5726
+        ]
+      ]
+    },
+    {
+      "id": "rail-delhi-chennai",
+      "name": "Delhi\u2013Chennai Grand Trunk",
+      "tier": "main",
+      "pts": [
+        [
+          77.209,
+          28.6139
+        ],
+        [
+          78.4867,
+          17.385
+        ],
+        [
+          80.2707,
+          13.0827
+        ]
+      ]
+    },
+    {
+      "id": "rail-mumbai-howrah",
+      "name": "Mumbai\u2013Howrah",
+      "tier": "main",
+      "pts": [
+        [
+          72.8777,
+          19.076
+        ],
+        [
+          79.0882,
+          21.1458
+        ],
+        [
+          81.6296,
+          21.2514
+        ],
+        [
+          85.3096,
+          23.3441
+        ],
+        [
+          88.3639,
+          22.5726
+        ]
+      ]
+    },
+    {
+      "id": "rail-konkan",
+      "name": "Konkan Railway",
+      "tier": "main",
+      "pts": [
+        [
+          72.8777,
+          19.076
+        ],
+        [
+          73.8278,
+          15.4909
+        ],
+        [
+          74.856,
+          12.9141
+        ],
+        [
+          76.2673,
+          9.9312
+        ]
+      ]
+    },
+    {
+      "id": "rail-delhi-mumbai",
+      "name": "Delhi\u2013Mumbai",
+      "tier": "main",
+      "pts": [
+        [
+          77.209,
+          28.6139
+        ],
+        [
+          75.7873,
+          26.9124
+        ],
+        [
+          72.5714,
+          23.0225
+        ],
+        [
+          72.8777,
+          19.076
+        ]
+      ]
+    }
+  ]
+}

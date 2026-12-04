@@ -1,0 +1,157 @@
+{
+  "name": "Republic of India",
+  "year": 2025,
+  "vintage": "2024–25 (MoSPI · RBI · CEA · UNESCO · NSSO)",
+  "currency": {
+    "primary": "USD",
+    "secondary": "INR",
+    "fx_hint": "≈ ₹84 per USD"
+  },
+  "metrics": [
+    {
+      "key": "population",
+      "label": "Population",
+      "value": 1450000000,
+      "display": "1.45B",
+      "unit": "residents",
+      "format": "compact",
+      "icon": "pop",
+      "color": "#e8dcc0",
+      "description": "Total population (~1.45 billion residents, ~17.7% of global population).",
+      "source": "MoSPI Technical Group on Population Projections / UN DESA (2025)"
+    },
+    {
+      "key": "gdp",
+      "label": "GDP",
+      "value": 4100000000000,
+      "display": "$4.1T",
+      "unit": "nominal USD / yr",
+      "format": "usd",
+      "icon": "y-gold",
+      "color": "#f2c94c",
+      "description": "Nominal Gross Domestic Product (~$4.1 trillion; ~+6.5% real annual growth).",
+      "source": "Reserve Bank of India (RBI) / MoSPI / IMF WEO (FY2024–25)"
+    },
+    {
+      "key": "power",
+      "label": "Power",
+      "value": 462,
+      "display": "462 GW",
+      "unit": "installed capacity (GW)",
+      "format": "gw",
+      "icon": "y-production",
+      "color": "#d9823b",
+      "description": "Installed electricity generation capacity (~462 GW; ~46% non-fossil solar, wind, hydro & nuclear).",
+      "source": "Central Electricity Authority (CEA), Ministry of Power (2025)"
+    },
+    {
+      "key": "agriculture",
+      "label": "Agriculture",
+      "value": 332000000,
+      "display": "332M t",
+      "unit": "tonnes foodgrain / yr",
+      "format": "tonnes",
+      "icon": "y-food",
+      "color": "#7fbf3f",
+      "description": "Annual foodgrain output (~332 million tonnes across rice, wheat, pulses & coarse cereals).",
+      "source": "Ministry of Agriculture & Farmers Welfare (FY2024–25 Advance Estimates)"
+    },
+    {
+      "key": "science",
+      "label": "Tech & R&D",
+      "value": 254000000000,
+      "display": "$254B",
+      "unit": "tech sector output (USD)",
+      "format": "usd",
+      "icon": "y-science",
+      "color": "#4fa3e0",
+      "description": "IT-BPM, digital infrastructure & space/R&D ecosystem (~$254B annual tech revenue).",
+      "source": "NASSCOM Strategic Review / MeitY / DST (FY2024)"
+    },
+    {
+      "key": "culture",
+      "label": "Heritage",
+      "value": 43,
+      "display": "43 Sites",
+      "unit": "UNESCO World Heritage sites",
+      "format": "int",
+      "icon": "y-culture",
+      "color": "#b07ce0",
+      "description": "43 UNESCO World Heritage properties (35 cultural, 7 natural, 1 mixed) & 3,690+ ASI monuments.",
+      "source": "UNESCO World Heritage Centre / Archaeological Survey of India (2024)"
+    },
+    {
+      "key": "literacy",
+      "label": "Literacy",
+      "value": 0.777,
+      "display": "77.7%",
+      "unit": "national literacy rate",
+      "format": "pct",
+      "icon": "l-degrees",
+      "color": "#89c997",
+      "description": "Adult literacy rate (~77.7%; +6.5% real GDP growth rate).",
+      "source": "NSO / Periodic Labour Force Survey (PLFS) & Census Baselines"
+    }
+  ],
+  "nation": {
+    "population": 1450000000,
+    "gdp": 4100000000000,
+    "growth": 0.065,
+    "literacy_rate": 0.777,
+    "power_gw": 462,
+    "yields": {
+      "food": 820,
+      "production": 910,
+      "gold": 1000,
+      "science": 740,
+      "culture": 680
+    }
+  },
+  "yields": [
+    {
+      "key": "food",
+      "icon": "y-food",
+      "emoji": "🌾",
+      "label": "Food",
+      "color": "#7fbf3f",
+      "unit": "index",
+      "description": "Agricultural output, irrigation & food-system strength across states and cities."
+    },
+    {
+      "key": "production",
+      "icon": "y-production",
+      "emoji": "⚙️",
+      "label": "Production",
+      "color": "#d9823b",
+      "unit": "index",
+      "description": "Manufacturing, power generation, mining and industrial capacity."
+    },
+    {
+      "key": "gold",
+      "icon": "y-gold",
+      "emoji": "💰",
+      "label": "Gold",
+      "color": "#f2c94c",
+      "unit": "usd",
+      "description": "Economic output (GSDP / Metro GDP) in current US dollars."
+    },
+    {
+      "key": "science",
+      "icon": "y-science",
+      "emoji": "🔬",
+      "label": "Science",
+      "color": "#4fa3e0",
+      "unit": "index",
+      "description": "IT services, R&D, space tech, higher education and innovation intensity."
+    },
+    {
+      "key": "culture",
+      "icon": "y-culture",
+      "emoji": "🎭",
+      "label": "Culture",
+      "color": "#b07ce0",
+      "unit": "index",
+      "description": "Heritage, arts, tourism and cultural institutions."
+    }
+  ]
+}

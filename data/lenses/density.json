@@ -1,0 +1,117 @@
+{
+  "id": "density",
+  "geometry": "choropleth",
+  "unit": "people/km\u00b2",
+  "coverage": "states",
+  "notes": "Population \u00f7 area from states.json seed.",
+  "states": {
+    "AP": {
+      "value": 326.2
+    },
+    "AR": {
+      "value": 19.6
+    },
+    "AS": {
+      "value": 455.3
+    },
+    "BR": {
+      "value": 1388.3
+    },
+    "CT": {
+      "value": 223.2
+    },
+    "GA": {
+      "value": 428.7
+    },
+    "GJ": {
+      "value": 364.8
+    },
+    "HR": {
+      "value": 681.7
+    },
+    "HP": {
+      "value": 134.1
+    },
+    "JH": {
+      "value": 503.7
+    },
+    "KA": {
+      "value": 354.1
+    },
+    "KL": {
+      "value": 918.0
+    },
+    "MP": {
+      "value": 282.1
+    },
+    "MH": {
+      "value": 410.7
+    },
+    "MN": {
+      "value": 144.4
+    },
+    "ML": {
+      "value": 149.3
+    },
+    "MZ": {
+      "value": 58.6
+    },
+    "NL": {
+      "value": 135.2
+    },
+    "OR": {
+      "value": 297.7
+    },
+    "PB": {
+      "value": 615.3
+    },
+    "RJ": {
+      "value": 238.4
+    },
+    "SK": {
+      "value": 97.1
+    },
+    "TN": {
+      "value": 602.9
+    },
+    "TG": {
+      "value": 340.1
+    },
+    "TR": {
+      "value": 396.8
+    },
+    "UP": {
+      "value": 1000.6
+    },
+    "UT": {
+      "value": 220.6
+    },
+    "WB": {
+      "value": 1136.8
+    },
+    "AN": {
+      "value": 48.9
+    },
+    "CH": {
+      "value": 10482.5
+    },
+    "DN": {
+      "value": 1021.6
+    },
+    "DL": {
+      "value": 14605.1
+    },
+    "JK": {
+      "value": 322.1
+    },
+    "LA": {
+      "value": 5.1
+    },
+    "LD": {
+      "value": 2125.0
+    },
+    "PY": {
+      "value": 3359.2
+    }
+  }
+}

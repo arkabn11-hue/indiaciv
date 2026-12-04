@@ -1,0 +1,81 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://indiaciv.local/schemas/wonders.schema.json",
+  "title": "IndiaCiv wonders",
+  "type": "object",
+  "required": [
+    "version",
+    "sources",
+    "wonders"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "wonders": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "short",
+          "kind",
+          "motif",
+          "stateCode",
+          "lat",
+          "lon",
+          "minRpx",
+          "metrics",
+          "blurb"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "short": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "motif": {
+            "type": "string"
+          },
+          "stateCode": {
+            "type": "string",
+            "pattern": "^IN-[A-Z]{2}$"
+          },
+          "lat": {
+            "type": "number"
+          },
+          "lon": {
+            "type": "number"
+          },
+          "minRpx": {
+            "type": "number",
+            "minimum": 0
+          },
+          "metrics": {
+            "type": "object"
+          },
+          "blurb": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

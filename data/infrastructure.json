@@ -1,0 +1,427 @@
+{
+  "version": 1,
+  "vintage": "IndiaCiv seed corridors 2025 (simplified lon/lat)",
+  "sources": [
+    "nhai",
+    "indian_railways",
+    "ipa",
+    "aai"
+  ],
+  "roads": [
+    {
+      "id": "golden-quadrilateral",
+      "name": "Golden Quadrilateral",
+      "kind": "highway",
+      "length_km": 5846,
+      "segments": [
+        {
+          "id": "gq-north",
+          "name": "Delhi\u2013Kolkata",
+          "pts": [
+            [
+              77.209,
+              28.6139
+            ],
+            [
+              78.0421,
+              27.1751
+            ],
+            [
+              80.3319,
+              26.4499
+            ],
+            [
+              82.9739,
+              25.3176
+            ],
+            [
+              85.1376,
+              25.5941
+            ],
+            [
+              88.3639,
+              22.5726
+            ]
+          ]
+        },
+        {
+          "id": "gq-east",
+          "name": "Kolkata\u2013Chennai",
+          "pts": [
+            [
+              88.3639,
+              22.5726
+            ],
+            [
+              85.8245,
+              20.2961
+            ],
+            [
+              83.2185,
+              17.6868
+            ],
+            [
+              80.2707,
+              13.0827
+            ]
+          ]
+        },
+        {
+          "id": "gq-south",
+          "name": "Chennai\u2013Mumbai",
+          "pts": [
+            [
+              80.2707,
+              13.0827
+            ],
+            [
+              77.5946,
+              12.9716
+            ],
+            [
+              73.8567,
+              18.5204
+            ],
+            [
+              72.8777,
+              19.076
+            ]
+          ]
+        },
+        {
+          "id": "gq-west",
+          "name": "Mumbai\u2013Delhi",
+          "pts": [
+            [
+              72.8777,
+              19.076
+            ],
+            [
+              72.5714,
+              23.0225
+            ],
+            [
+              75.7873,
+              26.9124
+            ],
+            [
+              77.209,
+              28.6139
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "rail": [
+    {
+      "id": "rail-rajdhani-east",
+      "name": "Delhi\u2013Howrah trunk",
+      "tier": "main",
+      "pts": [
+        [
+          77.209,
+          28.6139
+        ],
+        [
+          80.3319,
+          26.4499
+        ],
+        [
+          85.1376,
+          25.5941
+        ],
+        [
+          88.3639,
+          22.5726
+        ]
+      ]
+    },
+    {
+      "id": "rail-delhi-chennai",
+      "name": "Delhi\u2013Chennai Grand Trunk",
+      "tier": "main",
+      "pts": [
+        [
+          77.209,
+          28.6139
+        ],
+        [
+          78.4867,
+          17.385
+        ],
+        [
+          80.2707,
+          13.0827
+        ]
+      ]
+    },
+    {
+      "id": "rail-mumbai-howrah",
+      "name": "Mumbai\u2013Howrah",
+      "tier": "main",
+      "pts": [
+        [
+          72.8777,
+          19.076
+        ],
+        [
+          79.0882,
+          21.1458
+        ],
+        [
+          81.6296,
+          21.2514
+        ],
+        [
+          85.3096,
+          23.3441
+        ],
+        [
+          88.3639,
+          22.5726
+        ]
+      ]
+    },
+    {
+      "id": "rail-konkan",
+      "name": "Konkan Railway",
+      "tier": "main",
+      "pts": [
+        [
+          72.8777,
+          19.076
+        ],
+        [
+          73.8278,
+          15.4909
+        ],
+        [
+          74.856,
+          12.9141
+        ],
+        [
+          76.2673,
+          9.9312
+        ]
+      ]
+    },
+    {
+      "id": "rail-delhi-mumbai",
+      "name": "Delhi\u2013Mumbai",
+      "tier": "main",
+      "pts": [
+        [
+          77.209,
+          28.6139
+        ],
+        [
+          75.7873,
+          26.9124
+        ],
+        [
+          72.5714,
+          23.0225
+        ],
+        [
+          72.8777,
+          19.076
+        ]
+      ]
+    }
+  ],
+  "ports": [
+    {
+      "id": "mundra",
+      "name": "Mundra",
+      "stateCode": "IN-GJ",
+      "lat": 22.84,
+      "lon": 69.72,
+      "cargo_mt": 150,
+      "kind": "major"
+    },
+    {
+      "id": "jnpt",
+      "name": "Jawaharlal Nehru Port (Nhava Sheva)",
+      "stateCode": "IN-MH",
+      "lat": 18.95,
+      "lon": 72.95,
+      "cargo_mt": 80,
+      "kind": "major"
+    },
+    {
+      "id": "kandla",
+      "name": "Deendayal (Kandla)",
+      "stateCode": "IN-GJ",
+      "lat": 23.03,
+      "lon": 70.22,
+      "cargo_mt": 120,
+      "kind": "major"
+    },
+    {
+      "id": "paradip",
+      "name": "Paradip",
+      "stateCode": "IN-OR",
+      "lat": 20.26,
+      "lon": 86.67,
+      "cargo_mt": 140,
+      "kind": "major"
+    },
+    {
+      "id": "vizag",
+      "name": "Visakhapatnam",
+      "stateCode": "IN-AP",
+      "lat": 17.69,
+      "lon": 83.29,
+      "cargo_mt": 75,
+      "kind": "major"
+    },
+    {
+      "id": "chennai-port",
+      "name": "Chennai",
+      "stateCode": "IN-TN",
+      "lat": 13.1,
+      "lon": 80.3,
+      "cargo_mt": 50,
+      "kind": "major"
+    },
+    {
+      "id": "kolkata-haldia",
+      "name": "Kolkata\u2013Haldia",
+      "stateCode": "IN-WB",
+      "lat": 22.03,
+      "lon": 88.07,
+      "cargo_mt": 45,
+      "kind": "major"
+    },
+    {
+      "id": "cochin",
+      "name": "Cochin",
+      "stateCode": "IN-KL",
+      "lat": 9.97,
+      "lon": 76.27,
+      "cargo_mt": 35,
+      "kind": "major"
+    },
+    {
+      "id": "mangalore",
+      "name": "New Mangalore",
+      "stateCode": "IN-KA",
+      "lat": 12.92,
+      "lon": 74.8,
+      "cargo_mt": 40,
+      "kind": "major"
+    },
+    {
+      "id": "mormugao",
+      "name": "Mormugao",
+      "stateCode": "IN-GA",
+      "lat": 15.4,
+      "lon": 73.8,
+      "cargo_mt": 15,
+      "kind": "major"
+    }
+  ],
+  "airports": [
+    {
+      "id": "DEL",
+      "name": "Indira Gandhi International",
+      "city": "Delhi",
+      "stateCode": "IN-DL",
+      "lat": 28.5562,
+      "lon": 77.1,
+      "hub": "L",
+      "passengers_m": 72
+    },
+    {
+      "id": "BOM",
+      "name": "Chhatrapati Shivaji Maharaj International",
+      "city": "Mumbai",
+      "stateCode": "IN-MH",
+      "lat": 19.0896,
+      "lon": 72.8656,
+      "hub": "L",
+      "passengers_m": 52
+    },
+    {
+      "id": "BLR",
+      "name": "Kempegowda International",
+      "city": "Bengaluru",
+      "stateCode": "IN-KA",
+      "lat": 13.1986,
+      "lon": 77.7066,
+      "hub": "L",
+      "passengers_m": 36
+    },
+    {
+      "id": "MAA",
+      "name": "Chennai International",
+      "city": "Chennai",
+      "stateCode": "IN-TN",
+      "lat": 12.9941,
+      "lon": 80.1709,
+      "hub": "L",
+      "passengers_m": 22
+    },
+    {
+      "id": "HYD",
+      "name": "Rajiv Gandhi International",
+      "city": "Hyderabad",
+      "stateCode": "IN-TG",
+      "lat": 17.2403,
+      "lon": 78.4294,
+      "hub": "L",
+      "passengers_m": 25
+    },
+    {
+      "id": "CCU",
+      "name": "Netaji Subhas Chandra Bose International",
+      "city": "Kolkata",
+      "stateCode": "IN-WB",
+      "lat": 22.6547,
+      "lon": 88.4467,
+      "hub": "M",
+      "passengers_m": 20
+    },
+    {
+      "id": "AMD",
+      "name": "Sardar Vallabhbhai Patel International",
+      "city": "Ahmedabad",
+      "stateCode": "IN-GJ",
+      "lat": 23.0772,
+      "lon": 72.6347,
+      "hub": "M",
+      "passengers_m": 12
+    },
+    {
+      "id": "COK",
+      "name": "Cochin International",
+      "city": "Kochi",
+      "stateCode": "IN-KL",
+      "lat": 10.152,
+      "lon": 76.4019,
+      "hub": "M",
+      "passengers_m": 10
+    },
+    {
+      "id": "GOI",
+      "name": "Manohar International / Dabolim",
+      "city": "Goa",
+      "stateCode": "IN-GA",
+      "lat": 15.3808,
+      "lon": 73.8314,
+      "hub": "S",
+      "passengers_m": 8
+    },
+    {
+      "id": "GAU",
+      "name": "Lokpriya Gopinath Bordoloi International",
+      "city": "Guwahati",
+      "stateCode": "IN-AS",
+      "lat": 26.1061,
+      "lon": 91.5859,
+      "hub": "S",
+      "passengers_m": 6
+    }
+  ]
+}

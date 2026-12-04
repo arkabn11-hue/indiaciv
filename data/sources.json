@@ -1,0 +1,140 @@
+[
+  {
+    "id": "mospi_gsdp",
+    "title": "State-wise GSDP / NSDP",
+    "publisher": "Ministry of Statistics and Programme Implementation (MoSPI)",
+    "homepage": "https://www.mospi.gov.in/",
+    "description": "State domestic product series used for GSDP and per-capita figures (converted to illustrative USD).",
+    "used_for": [
+      "states.json gsdp_usd",
+      "nation GDP"
+    ],
+    "vintage": "2023-25 estimates"
+  },
+  {
+    "id": "census_projection",
+    "title": "Population projections / CRS",
+    "publisher": "Office of the Registrar General & Census Commissioner / MoHFW",
+    "homepage": "https://censusindia.gov.in/",
+    "description": "Population and urbanisation baselines updated with post-2011 projections.",
+    "used_for": [
+      "states population",
+      "cities population"
+    ],
+    "vintage": "2024-25 projections"
+  },
+  {
+    "id": "nfhs_literacy",
+    "title": "Literacy and social indicators",
+    "publisher": "NFHS / MoSPI education statistics",
+    "homepage": "https://nfhs.mohfw.gov.in/",
+    "description": "Literacy and related human-development indicators.",
+    "used_for": [
+      "literacy_rate",
+      "literacy lens"
+    ],
+    "vintage": "NFHS-5 / UDISE+"
+  },
+  {
+    "id": "cea_power",
+    "title": "Installed generation capacity",
+    "publisher": "Central Electricity Authority",
+    "homepage": "https://cea.nic.in/",
+    "description": "All-India and state installed capacity (GW).",
+    "used_for": [
+      "power_gw",
+      "nation power metric"
+    ],
+    "vintage": "2024-25"
+  },
+  {
+    "id": "nhai_gq",
+    "title": "National Highways / Golden Quadrilateral",
+    "publisher": "National Highways Authority of India",
+    "homepage": "https://nhai.gov.in/",
+    "description": "NH corridor geometry simplified to lon/lat polylines.",
+    "used_for": [
+      "infrastructure roads"
+    ],
+    "vintage": "2024"
+  },
+  {
+    "id": "ir_network",
+    "title": "Indian Railways network",
+    "publisher": "Ministry of Railways",
+    "homepage": "https://indianrailways.gov.in/",
+    "description": "Trunk rail corridors as simplified polylines.",
+    "used_for": [
+      "infrastructure rail",
+      "railways lens"
+    ],
+    "vintage": "2024"
+  },
+  {
+    "id": "ipa_ports",
+    "title": "Major ports cargo",
+    "publisher": "Indian Ports Association / Ministry of Ports",
+    "homepage": "https://www.ipa.nic.in/",
+    "description": "Major port tonnage and locations.",
+    "used_for": [
+      "resources ports",
+      "infrastructure ports"
+    ],
+    "vintage": "FY2023-24"
+  },
+  {
+    "id": "aai_airports",
+    "title": "Airport traffic",
+    "publisher": "Airports Authority of India / DGCA",
+    "homepage": "https://www.aai.aero/",
+    "description": "Passenger traffic at major airports.",
+    "used_for": [
+      "infrastructure airports"
+    ],
+    "vintage": "FY2023-24"
+  },
+  {
+    "id": "unesco_wh",
+    "title": "UNESCO World Heritage List",
+    "publisher": "UNESCO",
+    "homepage": "https://whc.unesco.org/",
+    "description": "Coordinates and status for heritage wonders.",
+    "used_for": [
+      "wonders.json"
+    ],
+    "vintage": "2024"
+  },
+  {
+    "id": "asi",
+    "title": "Archaeological Survey of India",
+    "publisher": "ASI / Ministry of Culture",
+    "homepage": "https://asi.nic.in/",
+    "description": "Monument metadata for curated wonders.",
+    "used_for": [
+      "wonders.json"
+    ],
+    "vintage": "2024"
+  },
+  {
+    "id": "imd_monsoon",
+    "title": "Southwest monsoon normals",
+    "publisher": "India Meteorological Department",
+    "homepage": "https://mausam.imd.gov.in/",
+    "description": "State-level monsoon rainfall normals for the monsoon lens.",
+    "used_for": [
+      "lenses/monsoon.json"
+    ],
+    "vintage": "IMD normals"
+  },
+  {
+    "id": "indiaciv_seed",
+    "title": "IndiaCiv curated seed",
+    "publisher": "IndiaCiv project",
+    "homepage": "",
+    "description": "Hand-curated blurbs, yields indices, zone tags and map motifs. Plausible 2024/25 figures where official series lag.",
+    "used_for": [
+      "all seed JSON"
+    ],
+    "vintage": "2025-03"
+  }
+]

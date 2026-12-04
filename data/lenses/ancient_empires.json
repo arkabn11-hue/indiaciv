@@ -1,0 +1,100 @@
+{
+  "id": "ancient_empires",
+  "geometry": "regions",
+  "notes": "Coarse modern-state proxies for historic imperial cores (illustrative).",
+  "regions": [
+    {
+      "id": "maurya",
+      "name": "Maurya Empire (core)",
+      "period": "c. 322\u2013185 BCE",
+      "color": "#c0392b",
+      "stateCodes": [
+        "IN-BR",
+        "IN-JH",
+        "IN-UP",
+        "IN-MP",
+        "IN-OR",
+        "IN-WB",
+        "IN-DL",
+        "IN-HR",
+        "IN-PB"
+      ],
+      "center": {
+        "lat": 25.6,
+        "lon": 85.1
+      }
+    },
+    {
+      "id": "gupta",
+      "name": "Gupta Empire (core)",
+      "period": "c. 320\u2013550 CE",
+      "color": "#8e44ad",
+      "stateCodes": [
+        "IN-UP",
+        "IN-MP",
+        "IN-BR",
+        "IN-WB",
+        "IN-JH"
+      ],
+      "center": {
+        "lat": 25.3,
+        "lon": 82.9
+      }
+    },
+    {
+      "id": "chola",
+      "name": "Chola Empire (core)",
+      "period": "c. 850\u20131279 CE",
+      "color": "#d35400",
+      "stateCodes": [
+        "IN-TN",
+        "IN-KL",
+        "IN-KA",
+        "IN-AP",
+        "IN-PY"
+      ],
+      "center": {
+        "lat": 10.8,
+        "lon": 78.7
+      }
+    },
+    {
+      "id": "vijayanagara",
+      "name": "Vijayanagara Empire (core)",
+      "period": "c. 1336\u20131646 CE",
+      "color": "#27ae60",
+      "stateCodes": [
+        "IN-KA",
+        "IN-AP",
+        "IN-TG",
+        "IN-TN",
+        "IN-GA"
+      ],
+      "center": {
+        "lat": 15.3,
+        "lon": 76.5
+      }
+    },
+    {
+      "id": "mughal",
+      "name": "Mughal Empire (core)",
+      "period": "c. 1526\u20131707 CE",
+      "color": "#2980b9",
+      "stateCodes": [
+        "IN-DL",
+        "IN-UP",
+        "IN-RJ",
+        "IN-MP",
+        "IN-GJ",
+        "IN-BR",
+        "IN-HR",
+        "IN-PB",
+        "IN-JK"
+      ],
+      "center": {
+        "lat": 28.6,
+        "lon": 77.2
+      }
+    }
+  ]
+}

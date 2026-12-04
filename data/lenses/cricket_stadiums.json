@@ -1,0 +1,115 @@
+{
+  "id": "cricket_stadiums",
+  "geometry": "points",
+  "notes": "Selected international / IPL venues.",
+  "points": [
+    {
+      "id": "wankhede",
+      "name": "Wankhede Stadium",
+      "city": "Mumbai",
+      "stateCode": "IN-MH",
+      "lat": 18.9388,
+      "lon": 72.8258,
+      "capacity": 33108
+    },
+    {
+      "id": "chinnaswamy",
+      "name": "M. Chinnaswamy Stadium",
+      "city": "Bengaluru",
+      "stateCode": "IN-KA",
+      "lat": 12.9788,
+      "lon": 77.5996,
+      "capacity": 40000
+    },
+    {
+      "id": "eden-gardens",
+      "name": "Eden Gardens",
+      "city": "Kolkata",
+      "stateCode": "IN-WB",
+      "lat": 22.5646,
+      "lon": 88.3433,
+      "capacity": 68000
+    },
+    {
+      "id": "chepauk",
+      "name": "M. A. Chidambaram Stadium",
+      "city": "Chennai",
+      "stateCode": "IN-TN",
+      "lat": 13.0627,
+      "lon": 80.2794,
+      "capacity": 50000
+    },
+    {
+      "id": "kotla",
+      "name": "Arun Jaitley Stadium",
+      "city": "Delhi",
+      "stateCode": "IN-DL",
+      "lat": 28.6378,
+      "lon": 77.2432,
+      "capacity": 41820
+    },
+    {
+      "id": "rajiv-hyd",
+      "name": "Rajiv Gandhi Intl. Cricket Stadium",
+      "city": "Hyderabad",
+      "stateCode": "IN-TG",
+      "lat": 17.4062,
+      "lon": 78.5505,
+      "capacity": 55000
+    },
+    {
+      "id": "motera",
+      "name": "Narendra Modi Stadium",
+      "city": "Ahmedabad",
+      "stateCode": "IN-GJ",
+      "lat": 23.0917,
+      "lon": 72.5975,
+      "capacity": 132000
+    },
+    {
+      "id": "pca-mohali",
+      "name": "IS Bindra Stadium",
+      "city": "Mohali",
+      "stateCode": "IN-PB",
+      "lat": 30.6909,
+      "lon": 76.7373,
+      "capacity": 26000
+    },
+    {
+      "id": "sca-jaipur",
+      "name": "Sawai Mansingh Stadium",
+      "city": "Jaipur",
+      "stateCode": "IN-RJ",
+      "lat": 26.894,
+      "lon": 75.803,
+      "capacity": 30000
+    },
+    {
+      "id": "greenfield-tvm",
+      "name": "Greenfield International Stadium",
+      "city": "Thiruvananthapuram",
+      "stateCode": "IN-KL",
+      "lat": 8.476,
+      "lon": 76.982,
+      "capacity": 50000
+    },
+    {
+      "id": "barsapara",
+      "name": "Barsapara Cricket Stadium",
+      "city": "Guwahati",
+      "stateCode": "IN-AS",
+      "lat": 26.12,
+      "lon": 91.76,
+      "capacity": 40000
+    },
+    {
+      "id": "hpca-dharamshala",
+      "name": "HPCA Stadium",
+      "city": "Dharamshala",
+      "stateCode": "IN-HP",
+      "lat": 32.197,
+      "lon": 76.325,
+      "capacity": 23000
+    }
+  ]
+}

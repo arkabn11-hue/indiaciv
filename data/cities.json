@@ -1,0 +1,1607 @@
+[
+  {
+    "id": "delhi",
+    "name": "Delhi",
+    "full": "National Capital Territory of Delhi",
+    "stateCode": "IN-DL",
+    "abbr": "DL",
+    "zone": "north",
+    "tier": 1,
+    "isNationalCapital": true,
+    "isStateCapital": true,
+    "lat": 28.6139,
+    "lon": 77.209,
+    "population": 21674000,
+    "growth": 0.018,
+    "yields": {
+      "food": 8,
+      "production": 45,
+      "gold": 95,
+      "science": 88,
+      "culture": 92
+    },
+    "primaryYield": "gold",
+    "tags": [
+      "capital",
+      "metro",
+      "politics",
+      "services"
+    ],
+    "blurb": "Seat of the Union government; dense NCT metro spanning New Delhi and satellite towns."
+  },
+  {
+    "id": "mumbai",
+    "name": "Mumbai",
+    "full": "Mumbai, Maharashtra",
+    "stateCode": "IN-MH",
+    "abbr": "MH",
+    "zone": "west",
+    "tier": 1,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 19.076,
+    "lon": 72.8777,
+    "population": 21400000,
+    "growth": 0.012,
+    "yields": {
+      "food": 6,
+      "production": 72,
+      "gold": 100,
+      "science": 78,
+      "culture": 95
+    },
+    "primaryYield": "gold",
+    "tags": [
+      "finance",
+      "port",
+      "film",
+      "metro"
+    ],
+    "blurb": "India's financial capital and busiest port city on the Arabian Sea."
+  },
+  {
+    "id": "kolkata",
+    "name": "Kolkata",
+    "full": "Kolkata, West Bengal",
+    "stateCode": "IN-WB",
+    "abbr": "WB",
+    "zone": "east",
+    "tier": 1,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 22.5726,
+    "lon": 88.3639,
+    "population": 15100000,
+    "growth": 0.006,
+    "yields": {
+      "food": 10,
+      "production": 48,
+      "gold": 62,
+      "science": 55,
+      "culture": 90
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "port",
+      "culture",
+      "metro",
+      "education"
+    ],
+    "blurb": "Eastern metro and historic colonial port on the Hooghly."
+  },
+  {
+    "id": "bengaluru",
+    "name": "Bengaluru",
+    "full": "Bengaluru, Karnataka",
+    "stateCode": "IN-KA",
+    "abbr": "KA",
+    "zone": "south",
+    "tier": 1,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "population": 13600000,
+    "growth": 0.028,
+    "yields": {
+      "food": 7,
+      "production": 65,
+      "gold": 88,
+      "science": 100,
+      "culture": 58
+    },
+    "primaryYield": "science",
+    "tags": [
+      "IT",
+      "startup",
+      "metro",
+      "aerospace"
+    ],
+    "blurb": "India's Silicon Valley — IT, startups, and aerospace R&D."
+  },
+  {
+    "id": "chennai",
+    "name": "Chennai",
+    "full": "Chennai, Tamil Nadu",
+    "stateCode": "IN-TN",
+    "abbr": "TN",
+    "zone": "south",
+    "tier": 1,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 13.0827,
+    "lon": 80.2707,
+    "population": 11800000,
+    "growth": 0.015,
+    "yields": {
+      "food": 8,
+      "production": 78,
+      "gold": 72,
+      "science": 68,
+      "culture": 60
+    },
+    "primaryYield": "production",
+    "tags": [
+      "auto",
+      "IT",
+      "port",
+      "metro"
+    ],
+    "blurb": "South India's auto and IT hub on the Coromandel Coast."
+  },
+  {
+    "id": "hyderabad",
+    "name": "Hyderabad",
+    "full": "Hyderabad, Telangana",
+    "stateCode": "IN-TG",
+    "abbr": "TG",
+    "zone": "south",
+    "tier": 1,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 17.385,
+    "lon": 78.4867,
+    "population": 10500000,
+    "growth": 0.025,
+    "yields": {
+      "food": 8,
+      "production": 58,
+      "gold": 78,
+      "science": 92,
+      "culture": 55
+    },
+    "primaryYield": "science",
+    "tags": [
+      "IT",
+      "pharma",
+      "metro"
+    ],
+    "blurb": "Cyberabad — IT and pharmaceutical capital of Telangana."
+  },
+  {
+    "id": "ahmedabad",
+    "name": "Ahmedabad",
+    "full": "Ahmedabad, Gujarat",
+    "stateCode": "IN-GJ",
+    "abbr": "GJ",
+    "zone": "west",
+    "tier": 1,
+    "isNationalCapital": false,
+    "isStateCapital": false,
+    "lat": 23.0225,
+    "lon": 72.5714,
+    "population": 8650000,
+    "growth": 0.02,
+    "yields": {
+      "food": 12,
+      "production": 70,
+      "gold": 68,
+      "science": 48,
+      "culture": 45
+    },
+    "primaryYield": "production",
+    "tags": [
+      "industry",
+      "textiles",
+      "metro"
+    ],
+    "blurb": "Gujarat's commercial engine and UNESCO World Heritage city."
+  },
+  {
+    "id": "pune",
+    "name": "Pune",
+    "full": "Pune, Maharashtra",
+    "stateCode": "IN-MH",
+    "abbr": "MH",
+    "zone": "west",
+    "tier": 1,
+    "isNationalCapital": false,
+    "isStateCapital": false,
+    "lat": 18.5204,
+    "lon": 73.8567,
+    "population": 7400000,
+    "growth": 0.022,
+    "yields": {
+      "food": 9,
+      "production": 68,
+      "gold": 70,
+      "science": 75,
+      "culture": 50
+    },
+    "primaryYield": "science",
+    "tags": [
+      "IT",
+      "auto",
+      "education",
+      "metro"
+    ],
+    "blurb": "Education and auto/IT hub of western Maharashtra."
+  },
+  {
+    "id": "jaipur",
+    "name": "Jaipur",
+    "full": "Jaipur, Rajasthan",
+    "stateCode": "IN-RJ",
+    "abbr": "RJ",
+    "zone": "west",
+    "tier": 1,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 26.9124,
+    "lon": 75.7873,
+    "population": 4100000,
+    "growth": 0.018,
+    "yields": {
+      "food": 10,
+      "production": 35,
+      "gold": 48,
+      "science": 32,
+      "culture": 78
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "tourism",
+      "heritage",
+      "capital"
+    ],
+    "blurb": "Pink City — Rajasthan's capital and tourism magnet."
+  },
+  {
+    "id": "lucknow",
+    "name": "Lucknow",
+    "full": "Lucknow, Uttar Pradesh",
+    "stateCode": "IN-UP",
+    "abbr": "UP",
+    "zone": "north",
+    "tier": 1,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 26.8467,
+    "lon": 80.9462,
+    "population": 3800000,
+    "growth": 0.016,
+    "yields": {
+      "food": 14,
+      "production": 32,
+      "gold": 45,
+      "science": 38,
+      "culture": 70
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "capital",
+      "culture",
+      "services"
+    ],
+    "blurb": "Awadhi capital known for culture, cuisine, and state administration."
+  },
+  {
+    "id": "patna",
+    "name": "Patna",
+    "full": "Patna, Bihar",
+    "stateCode": "IN-BR",
+    "abbr": "BR",
+    "zone": "east",
+    "tier": 1,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 25.5941,
+    "lon": 85.1376,
+    "population": 2500000,
+    "growth": 0.02,
+    "yields": {
+      "food": 18,
+      "production": 30,
+      "gold": 35,
+      "science": 32,
+      "culture": 55
+    },
+    "primaryYield": "food",
+    "tags": [
+      "capital",
+      "history",
+      "education"
+    ],
+    "blurb": "Capital of Bihar on the Ganga; ancient Pataliputra."
+  },
+  {
+    "id": "kochi",
+    "name": "Kochi",
+    "full": "Kochi, Kerala",
+    "stateCode": "IN-KL",
+    "abbr": "KL",
+    "zone": "south",
+    "tier": 1,
+    "isNationalCapital": false,
+    "isStateCapital": false,
+    "lat": 9.9312,
+    "lon": 76.2673,
+    "population": 2200000,
+    "growth": 0.012,
+    "yields": {
+      "food": 10,
+      "production": 40,
+      "gold": 48,
+      "science": 42,
+      "culture": 55
+    },
+    "primaryYield": "gold",
+    "tags": [
+      "port",
+      "IT",
+      "tourism",
+      "spices"
+    ],
+    "blurb": "Queen of the Arabian Sea — port, spices, and IT."
+  },
+  {
+    "id": "bhopal",
+    "name": "Bhopal",
+    "full": "Bhopal, Madhya Pradesh",
+    "stateCode": "IN-MP",
+    "abbr": "MP",
+    "zone": "central",
+    "tier": 1,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 23.2599,
+    "lon": 77.4126,
+    "population": 2100000,
+    "growth": 0.015,
+    "yields": {
+      "food": 12,
+      "production": 35,
+      "gold": 38,
+      "science": 42,
+      "culture": 40
+    },
+    "primaryYield": "science",
+    "tags": [
+      "capital",
+      "lakes",
+      "education"
+    ],
+    "blurb": "City of Lakes and Madhya Pradesh's administrative capital."
+  },
+  {
+    "id": "srinagar",
+    "name": "Srinagar",
+    "full": "Srinagar, Jammu and Kashmir",
+    "stateCode": "IN-JK",
+    "abbr": "JK",
+    "zone": "north",
+    "tier": 1,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 34.0837,
+    "lon": 74.7973,
+    "population": 1500000,
+    "growth": 0.01,
+    "yields": {
+      "food": 12,
+      "production": 18,
+      "gold": 25,
+      "science": 22,
+      "culture": 65
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "tourism",
+      "lakes",
+      "capital"
+    ],
+    "blurb": "Summer capital of J&K in the Kashmir Valley."
+  },
+  {
+    "id": "guwahati",
+    "name": "Guwahati",
+    "full": "Guwahati, Assam",
+    "stateCode": "IN-AS",
+    "abbr": "AS",
+    "zone": "northeast",
+    "tier": 1,
+    "isNationalCapital": false,
+    "isStateCapital": false,
+    "lat": 26.1445,
+    "lon": 91.7362,
+    "population": 1200000,
+    "growth": 0.018,
+    "yields": {
+      "food": 14,
+      "production": 28,
+      "gold": 32,
+      "science": 30,
+      "culture": 45
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "gateway",
+      "river",
+      "northeast"
+    ],
+    "blurb": "Gateway to Northeast India on the Brahmaputra."
+  },
+  {
+    "id": "surat",
+    "name": "Surat",
+    "full": "Surat, Gujarat",
+    "stateCode": "IN-GJ",
+    "abbr": "GJ",
+    "zone": "west",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": false,
+    "lat": 21.1702,
+    "lon": 72.8311,
+    "population": 7800000,
+    "growth": 0.03,
+    "yields": {
+      "food": 6,
+      "production": 80,
+      "gold": 65,
+      "science": 35,
+      "culture": 30
+    },
+    "primaryYield": "production",
+    "tags": [
+      "diamonds",
+      "textiles",
+      "port"
+    ],
+    "blurb": "Diamond polishing and textile powerhouse of Gujarat."
+  },
+  {
+    "id": "kanpur",
+    "name": "Kanpur",
+    "full": "Kanpur, Uttar Pradesh",
+    "stateCode": "IN-UP",
+    "abbr": "UP",
+    "zone": "north",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": false,
+    "lat": 26.4499,
+    "lon": 80.3319,
+    "population": 3200000,
+    "growth": 0.008,
+    "yields": {
+      "food": 12,
+      "production": 55,
+      "gold": 40,
+      "science": 30,
+      "culture": 35
+    },
+    "primaryYield": "production",
+    "tags": [
+      "industry",
+      "leather",
+      "textiles"
+    ],
+    "blurb": "Historic industrial city of the Gangetic plain."
+  },
+  {
+    "id": "nagpur",
+    "name": "Nagpur",
+    "full": "Nagpur, Maharashtra",
+    "stateCode": "IN-MH",
+    "abbr": "MH",
+    "zone": "west",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": false,
+    "lat": 21.1458,
+    "lon": 79.0882,
+    "population": 2900000,
+    "growth": 0.014,
+    "yields": {
+      "food": 15,
+      "production": 48,
+      "gold": 42,
+      "science": 35,
+      "culture": 32
+    },
+    "primaryYield": "production",
+    "tags": [
+      "logistics",
+      "oranges",
+      "industry"
+    ],
+    "blurb": "Geographic centre of India; logistics and orange trade hub."
+  },
+  {
+    "id": "indore",
+    "name": "Indore",
+    "full": "Indore, Madhya Pradesh",
+    "stateCode": "IN-MP",
+    "abbr": "MP",
+    "zone": "central",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": false,
+    "lat": 22.7196,
+    "lon": 75.8577,
+    "population": 2700000,
+    "growth": 0.022,
+    "yields": {
+      "food": 14,
+      "production": 50,
+      "gold": 48,
+      "science": 40,
+      "culture": 38
+    },
+    "primaryYield": "production",
+    "tags": [
+      "commerce",
+      "IT",
+      "food"
+    ],
+    "blurb": "Commercial capital of Madhya Pradesh and clean-city pioneer."
+  },
+  {
+    "id": "coimbatore",
+    "name": "Coimbatore",
+    "full": "Coimbatore, Tamil Nadu",
+    "stateCode": "IN-TN",
+    "abbr": "TN",
+    "zone": "south",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": false,
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "population": 2500000,
+    "growth": 0.015,
+    "yields": {
+      "food": 10,
+      "production": 65,
+      "gold": 50,
+      "science": 45,
+      "culture": 35
+    },
+    "primaryYield": "production",
+    "tags": [
+      "textiles",
+      "engineering",
+      "education"
+    ],
+    "blurb": "Manchester of South India — textiles and engineering."
+  },
+  {
+    "id": "visakhapatnam",
+    "name": "Visakhapatnam",
+    "full": "Visakhapatnam, Andhra Pradesh",
+    "stateCode": "IN-AP",
+    "abbr": "AP",
+    "zone": "south",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": false,
+    "lat": 17.6868,
+    "lon": 83.2185,
+    "population": 2200000,
+    "growth": 0.016,
+    "yields": {
+      "food": 10,
+      "production": 55,
+      "gold": 48,
+      "science": 40,
+      "culture": 35
+    },
+    "primaryYield": "production",
+    "tags": [
+      "port",
+      "steel",
+      "navy"
+    ],
+    "blurb": "Major east-coast port and naval base."
+  },
+  {
+    "id": "vadodara",
+    "name": "Vadodara",
+    "full": "Vadodara, Gujarat",
+    "stateCode": "IN-GJ",
+    "abbr": "GJ",
+    "zone": "west",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": false,
+    "lat": 22.3072,
+    "lon": 73.1812,
+    "population": 2200000,
+    "growth": 0.014,
+    "yields": {
+      "food": 10,
+      "production": 55,
+      "gold": 48,
+      "science": 42,
+      "culture": 40
+    },
+    "primaryYield": "production",
+    "tags": [
+      "industry",
+      "petrochem",
+      "education"
+    ],
+    "blurb": "Industrial and cultural city of central Gujarat."
+  },
+  {
+    "id": "amaravati",
+    "name": "Amaravati",
+    "full": "Amaravati–Vijayawada, Andhra Pradesh",
+    "stateCode": "IN-AP",
+    "abbr": "AP",
+    "zone": "south",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 16.5417,
+    "lon": 80.515,
+    "population": 1950000,
+    "growth": 0.024,
+    "yields": {
+      "food": 58,
+      "production": 42,
+      "gold": 48,
+      "science": 40,
+      "culture": 38
+    },
+    "primaryYield": "food",
+    "tags": [
+      "capital",
+      "agriculture",
+      "river"
+    ],
+    "blurb": "Planned capital of Andhra Pradesh on the Krishna River beside Vijayawada."
+  },
+  {
+    "id": "thiruvananthapuram",
+    "name": "Thiruvananthapuram",
+    "full": "Thiruvananthapuram, Kerala",
+    "stateCode": "IN-KL",
+    "abbr": "KL",
+    "zone": "south",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 8.5241,
+    "lon": 76.9366,
+    "population": 1800000,
+    "growth": 0.01,
+    "yields": {
+      "food": 8,
+      "production": 28,
+      "gold": 38,
+      "science": 55,
+      "culture": 48
+    },
+    "primaryYield": "science",
+    "tags": [
+      "capital",
+      "space",
+      "IT"
+    ],
+    "blurb": "Kerala capital and home to ISRO's VSSC."
+  },
+  {
+    "id": "nashik",
+    "name": "Nashik",
+    "full": "Nashik, Maharashtra",
+    "stateCode": "IN-MH",
+    "abbr": "MH",
+    "zone": "west",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": false,
+    "lat": 19.9975,
+    "lon": 73.7898,
+    "population": 1800000,
+    "growth": 0.015,
+    "yields": {
+      "food": 18,
+      "production": 40,
+      "gold": 35,
+      "science": 28,
+      "culture": 45
+    },
+    "primaryYield": "food",
+    "tags": [
+      "wine",
+      "pilgrimage",
+      "industry"
+    ],
+    "blurb": "Wine country and Kumbh pilgrimage city of Maharashtra."
+  },
+  {
+    "id": "gurugram",
+    "name": "Gurugram",
+    "full": "Gurugram, Haryana (NCR)",
+    "stateCode": "IN-HR",
+    "abbr": "HR",
+    "zone": "north",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": false,
+    "lat": 28.4595,
+    "lon": 77.0266,
+    "population": 1650000,
+    "growth": 0.036,
+    "yields": {
+      "food": 6,
+      "production": 68,
+      "gold": 84,
+      "science": 78,
+      "culture": 42
+    },
+    "primaryYield": "gold",
+    "tags": [
+      "IT",
+      "finance",
+      "auto",
+      "NCR"
+    ],
+    "blurb": "Major NCR corporate, automotive and software hub in Haryana."
+  },
+  {
+    "id": "varanasi",
+    "name": "Varanasi",
+    "full": "Varanasi, Uttar Pradesh",
+    "stateCode": "IN-UP",
+    "abbr": "UP",
+    "zone": "north",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": false,
+    "lat": 25.3176,
+    "lon": 82.9739,
+    "population": 1600000,
+    "growth": 0.012,
+    "yields": {
+      "food": 12,
+      "production": 22,
+      "gold": 30,
+      "science": 35,
+      "culture": 95
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "heritage",
+      "pilgrimage",
+      "Ganga"
+    ],
+    "blurb": "One of the world's oldest living cities; spiritual capital."
+  },
+  {
+    "id": "madurai",
+    "name": "Madurai",
+    "full": "Madurai, Tamil Nadu",
+    "stateCode": "IN-TN",
+    "abbr": "TN",
+    "zone": "south",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": false,
+    "lat": 9.9252,
+    "lon": 78.1198,
+    "population": 1600000,
+    "growth": 0.01,
+    "yields": {
+      "food": 10,
+      "production": 32,
+      "gold": 30,
+      "science": 25,
+      "culture": 80
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "temple",
+      "heritage",
+      "pilgrimage"
+    ],
+    "blurb": "Temple city centred on Meenakshi Amman."
+  },
+  {
+    "id": "ranchi",
+    "name": "Ranchi",
+    "full": "Ranchi, Jharkhand",
+    "stateCode": "IN-JH",
+    "abbr": "JH",
+    "zone": "east",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 23.3441,
+    "lon": 85.3096,
+    "population": 1500000,
+    "growth": 0.014,
+    "yields": {
+      "food": 10,
+      "production": 40,
+      "gold": 32,
+      "science": 28,
+      "culture": 30
+    },
+    "primaryYield": "production",
+    "tags": [
+      "capital",
+      "mining",
+      "plateau"
+    ],
+    "blurb": "Jharkhand's capital on the Chota Nagpur Plateau."
+  },
+  {
+    "id": "raipur",
+    "name": "Raipur",
+    "full": "Raipur, Chhattisgarh",
+    "stateCode": "IN-CT",
+    "abbr": "CT",
+    "zone": "central",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 21.2514,
+    "lon": 81.6296,
+    "population": 1400000,
+    "growth": 0.016,
+    "yields": {
+      "food": 12,
+      "production": 48,
+      "gold": 35,
+      "science": 25,
+      "culture": 28
+    },
+    "primaryYield": "production",
+    "tags": [
+      "capital",
+      "steel",
+      "rice"
+    ],
+    "blurb": "Chhattisgarh capital in India's rice bowl."
+  },
+  {
+    "id": "prayagraj",
+    "name": "Prayagraj",
+    "full": "Prayagraj, Uttar Pradesh",
+    "stateCode": "IN-UP",
+    "abbr": "UP",
+    "zone": "north",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": false,
+    "lat": 25.4358,
+    "lon": 81.8463,
+    "population": 1400000,
+    "growth": 0.01,
+    "yields": {
+      "food": 14,
+      "production": 25,
+      "gold": 28,
+      "science": 35,
+      "culture": 70
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "pilgrimage",
+      "sangam",
+      "education"
+    ],
+    "blurb": "Triveni Sangam of Ganga, Yamuna and mythical Saraswati."
+  },
+  {
+    "id": "amritsar",
+    "name": "Amritsar",
+    "full": "Amritsar, Punjab",
+    "stateCode": "IN-PB",
+    "abbr": "PB",
+    "zone": "north",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": false,
+    "lat": 31.634,
+    "lon": 74.8723,
+    "population": 1300000,
+    "growth": 0.01,
+    "yields": {
+      "food": 14,
+      "production": 28,
+      "gold": 35,
+      "science": 25,
+      "culture": 75
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "heritage",
+      "sikh",
+      "border"
+    ],
+    "blurb": "Home of the Golden Temple and Punjab's cultural heart."
+  },
+  {
+    "id": "mysuru",
+    "name": "Mysuru",
+    "full": "Mysuru, Karnataka",
+    "stateCode": "IN-KA",
+    "abbr": "KA",
+    "zone": "south",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": false,
+    "lat": 12.2958,
+    "lon": 76.6394,
+    "population": 1300000,
+    "growth": 0.012,
+    "yields": {
+      "food": 10,
+      "production": 30,
+      "gold": 35,
+      "science": 38,
+      "culture": 70
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "heritage",
+      "tourism",
+      "IT"
+    ],
+    "blurb": "Heritage city of palaces and silk, south of Bengaluru."
+  },
+  {
+    "id": "jodhpur",
+    "name": "Jodhpur",
+    "full": "Jodhpur, Rajasthan",
+    "stateCode": "IN-RJ",
+    "abbr": "RJ",
+    "zone": "west",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": false,
+    "lat": 26.2389,
+    "lon": 73.0243,
+    "population": 1300000,
+    "growth": 0.014,
+    "yields": {
+      "food": 8,
+      "production": 25,
+      "gold": 30,
+      "science": 20,
+      "culture": 60
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "heritage",
+      "fort",
+      "tourism"
+    ],
+    "blurb": "Blue City beneath Mehrangarh Fort in the Thar."
+  },
+  {
+    "id": "chandigarh",
+    "name": "Chandigarh",
+    "full": "Chandigarh UT",
+    "stateCode": "IN-CH",
+    "abbr": "CH",
+    "zone": "north",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 30.7333,
+    "lon": 76.7794,
+    "population": 1200000,
+    "growth": 0.014,
+    "yields": {
+      "food": 5,
+      "production": 25,
+      "gold": 42,
+      "science": 48,
+      "culture": 40
+    },
+    "primaryYield": "science",
+    "tags": [
+      "planned",
+      "capital",
+      "architecture"
+    ],
+    "blurb": "Le Corbusier's planned capital shared by Punjab and Haryana."
+  },
+  {
+    "id": "bhubaneswar",
+    "name": "Bhubaneswar",
+    "full": "Bhubaneswar, Odisha",
+    "stateCode": "IN-OR",
+    "abbr": "OR",
+    "zone": "east",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 20.2961,
+    "lon": 85.8245,
+    "population": 1100000,
+    "growth": 0.02,
+    "yields": {
+      "food": 10,
+      "production": 35,
+      "gold": 38,
+      "science": 42,
+      "culture": 55
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "capital",
+      "temples",
+      "IT"
+    ],
+    "blurb": "Temple city and emerging IT hub of Odisha."
+  },
+  {
+    "id": "dehradun",
+    "name": "Dehradun",
+    "full": "Dehradun, Uttarakhand",
+    "stateCode": "IN-UT",
+    "abbr": "UT",
+    "zone": "north",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 30.3165,
+    "lon": 78.0322,
+    "population": 800000,
+    "growth": 0.015,
+    "yields": {
+      "food": 8,
+      "production": 22,
+      "gold": 30,
+      "science": 40,
+      "culture": 35
+    },
+    "primaryYield": "science",
+    "tags": [
+      "capital",
+      "education",
+      "hills"
+    ],
+    "blurb": "Doon Valley capital and education hub of Uttarakhand."
+  },
+  {
+    "id": "jammu",
+    "name": "Jammu",
+    "full": "Jammu, Jammu and Kashmir",
+    "stateCode": "IN-JK",
+    "abbr": "JK",
+    "zone": "north",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": false,
+    "lat": 32.7266,
+    "lon": 74.857,
+    "population": 700000,
+    "growth": 0.012,
+    "yields": {
+      "food": 10,
+      "production": 20,
+      "gold": 22,
+      "science": 18,
+      "culture": 40
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "winter-capital",
+      "pilgrimage"
+    ],
+    "blurb": "Winter capital of J&K and gateway to the Vaishno Devi shrine."
+  },
+  {
+    "id": "puducherry",
+    "name": "Puducherry",
+    "full": "Puducherry UT",
+    "stateCode": "IN-PY",
+    "abbr": "PY",
+    "zone": "south",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 11.9416,
+    "lon": 79.8083,
+    "population": 650000,
+    "growth": 0.01,
+    "yields": {
+      "food": 6,
+      "production": 18,
+      "gold": 28,
+      "science": 22,
+      "culture": 48
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "capital",
+      "french",
+      "tourism",
+      "coast"
+    ],
+    "blurb": "Former French colony on the Coromandel Coast."
+  },
+  {
+    "id": "shillong",
+    "name": "Shillong",
+    "full": "Shillong, Meghalaya",
+    "stateCode": "IN-ML",
+    "abbr": "ML",
+    "zone": "northeast",
+    "tier": 2,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 25.5788,
+    "lon": 91.8933,
+    "population": 350000,
+    "growth": 0.01,
+    "yields": {
+      "food": 5,
+      "production": 10,
+      "gold": 16,
+      "science": 18,
+      "culture": 30
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "capital",
+      "hills",
+      "education"
+    ],
+    "blurb": "Scotland of the East — Meghalaya's capital."
+  },
+  {
+    "id": "tiruchirappalli",
+    "name": "Tiruchirappalli",
+    "full": "Tiruchirappalli, Tamil Nadu",
+    "stateCode": "IN-TN",
+    "abbr": "TN",
+    "zone": "south",
+    "tier": 3,
+    "isNationalCapital": false,
+    "isStateCapital": false,
+    "lat": 10.7905,
+    "lon": 78.7047,
+    "population": 1100000,
+    "growth": 0.01,
+    "yields": {
+      "food": 10,
+      "production": 42,
+      "gold": 32,
+      "science": 35,
+      "culture": 45
+    },
+    "primaryYield": "production",
+    "tags": [
+      "engineering",
+      "temple",
+      "education"
+    ],
+    "blurb": "Rock Fort city and engineering hub of Tamil Nadu."
+  },
+  {
+    "id": "mangaluru",
+    "name": "Mangaluru",
+    "full": "Mangaluru, Karnataka",
+    "stateCode": "IN-KA",
+    "abbr": "KA",
+    "zone": "south",
+    "tier": 3,
+    "isNationalCapital": false,
+    "isStateCapital": false,
+    "lat": 12.9141,
+    "lon": 74.856,
+    "population": 700000,
+    "growth": 0.012,
+    "yields": {
+      "food": 8,
+      "production": 35,
+      "gold": 38,
+      "science": 30,
+      "culture": 35
+    },
+    "primaryYield": "production",
+    "tags": [
+      "port",
+      "education",
+      "industry"
+    ],
+    "blurb": "Port city of coastal Karnataka."
+  },
+  {
+    "id": "agartala",
+    "name": "Agartala",
+    "full": "Agartala, Tripura",
+    "stateCode": "IN-TR",
+    "abbr": "TR",
+    "zone": "northeast",
+    "tier": 3,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 23.8315,
+    "lon": 91.2868,
+    "population": 520000,
+    "growth": 0.014,
+    "yields": {
+      "food": 8,
+      "production": 14,
+      "gold": 16,
+      "science": 14,
+      "culture": 28
+    },
+    "primaryYield": "food",
+    "tags": [
+      "capital",
+      "border",
+      "northeast"
+    ],
+    "blurb": "Tripura capital near the Bangladesh border."
+  },
+  {
+    "id": "imphal",
+    "name": "Imphal",
+    "full": "Imphal, Manipur",
+    "stateCode": "IN-MN",
+    "abbr": "MN",
+    "zone": "northeast",
+    "tier": 3,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 24.817,
+    "lon": 93.9368,
+    "population": 420000,
+    "growth": 0.012,
+    "yields": {
+      "food": 8,
+      "production": 12,
+      "gold": 14,
+      "science": 14,
+      "culture": 35
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "capital",
+      "northeast",
+      "polo"
+    ],
+    "blurb": "Manipur's capital in the Imphal Valley."
+  },
+  {
+    "id": "gandhinagar",
+    "name": "Gandhinagar",
+    "full": "Gandhinagar, Gujarat",
+    "stateCode": "IN-GJ",
+    "abbr": "GJ",
+    "zone": "west",
+    "tier": 3,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 23.2156,
+    "lon": 72.6369,
+    "population": 410000,
+    "growth": 0.026,
+    "yields": {
+      "food": 10,
+      "production": 32,
+      "gold": 56,
+      "science": 58,
+      "culture": 28
+    },
+    "primaryYield": "science",
+    "tags": [
+      "capital",
+      "finance",
+      "GIFT City"
+    ],
+    "blurb": "Green planned capital of Gujarat, home to GIFT City financial hub."
+  },
+  {
+    "id": "aizawl",
+    "name": "Aizawl",
+    "full": "Aizawl, Mizoram",
+    "stateCode": "IN-MZ",
+    "abbr": "MZ",
+    "zone": "northeast",
+    "tier": 3,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 23.7271,
+    "lon": 92.7176,
+    "population": 320000,
+    "growth": 0.012,
+    "yields": {
+      "food": 5,
+      "production": 8,
+      "gold": 12,
+      "science": 14,
+      "culture": 28
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "capital",
+      "hills",
+      "northeast"
+    ],
+    "blurb": "Ridgeline capital of Mizoram."
+  },
+  {
+    "id": "daman",
+    "name": "Daman",
+    "full": "Daman, Dadra & Nagar Haveli and Daman & Diu",
+    "stateCode": "IN-DN",
+    "abbr": "DN",
+    "zone": "west",
+    "tier": 3,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 20.3974,
+    "lon": 72.8328,
+    "population": 240000,
+    "growth": 0.022,
+    "yields": {
+      "food": 5,
+      "production": 42,
+      "gold": 28,
+      "science": 14,
+      "culture": 22
+    },
+    "primaryYield": "production",
+    "tags": [
+      "capital",
+      "coast",
+      "manufacturing"
+    ],
+    "blurb": "Coastal Union Territory capital on the Arabian Sea near Gujarat."
+  },
+  {
+    "id": "shimla",
+    "name": "Shimla",
+    "full": "Shimla, Himachal Pradesh",
+    "stateCode": "IN-HP",
+    "abbr": "HP",
+    "zone": "north",
+    "tier": 3,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 31.1048,
+    "lon": 77.1734,
+    "population": 220000,
+    "growth": 0.008,
+    "yields": {
+      "food": 5,
+      "production": 10,
+      "gold": 18,
+      "science": 16,
+      "culture": 40
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "capital",
+      "hills",
+      "tourism"
+    ],
+    "blurb": "Colonial hill-station capital of Himachal Pradesh."
+  },
+  {
+    "id": "port-blair",
+    "name": "Port Blair",
+    "full": "Port Blair, Andaman and Nicobar",
+    "stateCode": "IN-AN",
+    "abbr": "AN",
+    "zone": "islands",
+    "tier": 3,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 11.6234,
+    "lon": 92.7265,
+    "population": 140000,
+    "growth": 0.01,
+    "yields": {
+      "food": 5,
+      "production": 8,
+      "gold": 12,
+      "science": 10,
+      "culture": 22
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "capital",
+      "islands",
+      "naval",
+      "tourism"
+    ],
+    "blurb": "Capital of the Andaman & Nicobar Islands."
+  },
+  {
+    "id": "itanagar",
+    "name": "Itanagar",
+    "full": "Itanagar, Arunachal Pradesh",
+    "stateCode": "IN-AR",
+    "abbr": "AR",
+    "zone": "northeast",
+    "tier": 3,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 27.0844,
+    "lon": 93.6053,
+    "population": 140000,
+    "growth": 0.015,
+    "yields": {
+      "food": 5,
+      "production": 8,
+      "gold": 10,
+      "science": 10,
+      "culture": 22
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "capital",
+      "hills",
+      "northeast"
+    ],
+    "blurb": "Capital of Arunachal Pradesh in the eastern Himalaya."
+  },
+  {
+    "id": "gangtok",
+    "name": "Gangtok",
+    "full": "Gangtok, Sikkim",
+    "stateCode": "IN-SK",
+    "abbr": "SK",
+    "zone": "northeast",
+    "tier": 3,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 27.3389,
+    "lon": 88.6065,
+    "population": 120000,
+    "growth": 0.01,
+    "yields": {
+      "food": 4,
+      "production": 8,
+      "gold": 14,
+      "science": 12,
+      "culture": 30
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "capital",
+      "hills",
+      "tourism"
+    ],
+    "blurb": "Sikkim's hill capital overlooking Kangchenjunga."
+  },
+  {
+    "id": "kohima",
+    "name": "Kohima",
+    "full": "Kohima, Nagaland",
+    "stateCode": "IN-NL",
+    "abbr": "NL",
+    "zone": "northeast",
+    "tier": 3,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 25.6751,
+    "lon": 94.1086,
+    "population": 120000,
+    "growth": 0.01,
+    "yields": {
+      "food": 5,
+      "production": 7,
+      "gold": 10,
+      "science": 10,
+      "culture": 32
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "capital",
+      "ww2",
+      "northeast"
+    ],
+    "blurb": "Nagaland capital and WWII battle site."
+  },
+  {
+    "id": "panaji",
+    "name": "Panaji",
+    "full": "Panaji, Goa",
+    "stateCode": "IN-GA",
+    "abbr": "GA",
+    "zone": "south",
+    "tier": 3,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 15.4909,
+    "lon": 73.8278,
+    "population": 115000,
+    "growth": 0.008,
+    "yields": {
+      "food": 5,
+      "production": 12,
+      "gold": 28,
+      "science": 16,
+      "culture": 45
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "capital",
+      "tourism",
+      "coast"
+    ],
+    "blurb": "Goa's riverside capital with Indo-Portuguese heritage."
+  },
+  {
+    "id": "leh",
+    "name": "Leh",
+    "full": "Leh, Ladakh",
+    "stateCode": "IN-LA",
+    "abbr": "LA",
+    "zone": "north",
+    "tier": 3,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 34.1526,
+    "lon": 77.5771,
+    "population": 45000,
+    "growth": 0.015,
+    "yields": {
+      "food": 3,
+      "production": 6,
+      "gold": 10,
+      "science": 12,
+      "culture": 40
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "capital",
+      "high-altitude",
+      "tourism"
+    ],
+    "blurb": "High-altitude capital of Ladakh on the Indus."
+  },
+  {
+    "id": "kavaratti",
+    "name": "Kavaratti",
+    "full": "Kavaratti, Lakshadweep",
+    "stateCode": "IN-LD",
+    "abbr": "LD",
+    "zone": "islands",
+    "tier": 3,
+    "isNationalCapital": false,
+    "isStateCapital": true,
+    "lat": 10.5667,
+    "lon": 72.6417,
+    "population": 14000,
+    "growth": 0.008,
+    "yields": {
+      "food": 8,
+      "production": 4,
+      "gold": 6,
+      "science": 6,
+      "culture": 14
+    },
+    "primaryYield": "culture",
+    "tags": [
+      "capital",
+      "lagoon",
+      "coral",
+      "fisheries"
+    ],
+    "blurb": "Coral atoll capital of Lakshadweep in the Laccadive Sea."
+  }
+]
