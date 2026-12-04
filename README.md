@@ -2,7 +2,7 @@
 
 An open-source, *Civilization VI*-style interactive strategy map of the Republic of India covering all **28 States and 8 Union Territories**, built with vanilla ES modules, Canvas 2D pixel/vector art, zero framework dependencies, and human-readable JSON datasets.
 
-> **Live Demo:**(https://arkabn11-hue.github.io/indiaciv/#at=2124,1698,1.08)
+> **Live Demo:**(https://arkabn11-hue.github.io/indiaciv/)
 
 ---
 
